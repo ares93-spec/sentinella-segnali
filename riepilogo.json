@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-01 10:54",
+  "generato": "2026-12-01 11:54",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -750,13 +750,12 @@
     "data": "2026-12-01",
     "completo": true,
     "problemi": {
-      "dolthub": "1 lotti falliti: DoltHub lotto 1: ReadTimeout: HTTPSConnectionPool(host='www.dolthub.com', port=443): Read timed out. (read timeout=40)",
       "dati_non_validi": {
         "volatilità di base negativa": 14,
         "varianza dell'evento negativa": 9,
         "meno di due scadenze che contengono l'evento": 3
       },
-      "orario_ignoto": "33 titoli nella finestra senza orario (trattati come prima dell'apertura)"
+      "orario_ignoto": "30 titoli nella finestra senza orario (trattati come prima dell'apertura)"
     },
     "nota": "Solo informazione per l'agente: nessun ordine e nessuna regola nuova. Piano: strategia/piano-radar-movimenti.md",
     "soglie": {
@@ -788,17 +787,16 @@
         "rating_ok": 517,
         "utili_prossimi_60_giorni": 76,
         "in_finestra": 29,
-        "cancello_ok": 9,
-        "validi": 5,
-        "economici": 0,
-        "cari": 1,
+        "cancello_ok": 8,
+        "validi": 8,
+        "economici": 1,
+        "cari": 3,
         "dato_non_valido": 1,
-        "storico_insufficiente": 4,
+        "storico_insufficiente": 0,
         "senza_data_utili": 442,
         "esclusi_per_motivo": {
-          "liquidità: open interest": 11,
+          "liquidità: open interest": 12,
           "liquidità: forchetta": 8,
-          "storico insufficiente: storico insufficiente": 4,
           "dato non valido: varianza dell'evento negativa": 1
         }
       },
@@ -808,21 +806,20 @@
         "rating_ok": 1689,
         "utili_prossimi_60_giorni": 212,
         "in_finestra": 91,
-        "cancello_ok": 4,
-        "validi": 2,
+        "cancello_ok": 5,
+        "validi": 5,
         "economici": 0,
         "cari": 1,
         "dato_non_valido": 25,
-        "storico_insufficiente": 2,
+        "storico_insufficiente": 0,
         "senza_data_utili": 1788,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 46,
+          "liquidità: forchetta": 45,
           "dato non valido: volatilità di base negativa": 14,
           "liquidità: liquidity rating": 13,
           "dato non valido: varianza dell'evento negativa": 8,
           "dato non valido: meno di due scadenze che contengono l'evento": 3,
-          "liquidità: open interest": 3,
-          "storico insufficiente: storico insufficiente": 2
+          "liquidità: open interest": 3
         }
       }
     },
@@ -830,10 +827,10 @@
       {
         "segmento": "large",
         "fascia": "1-3",
-        "validi": 2,
+        "validi": 3,
         "economici": 0,
-        "cari": 0,
-        "mediana_rapporto": 0.912,
+        "cari": 1,
+        "mediana_rapporto": 0.999,
         "mediana_implicito_su_straddle": 0.77
       },
       {
@@ -848,20 +845,20 @@
       {
         "segmento": "large",
         "fascia": "8-15",
-        "validi": 3,
-        "economici": 0,
-        "cari": 1,
+        "validi": 5,
+        "economici": 1,
+        "cari": 2,
         "mediana_rapporto": 1.083,
-        "mediana_implicito_su_straddle": 0.69
+        "mediana_implicito_su_straddle": 0.681
       },
       {
         "segmento": "small/mid",
         "fascia": "1-3",
-        "validi": 0,
+        "validi": 2,
         "economici": 0,
         "cari": 0,
-        "mediana_rapporto": null,
-        "mediana_implicito_su_straddle": null
+        "mediana_rapporto": 0.931,
+        "mediana_implicito_su_straddle": 0.732
       },
       {
         "segmento": "small/mid",
@@ -875,11 +872,11 @@
       {
         "segmento": "small/mid",
         "fascia": "8-15",
-        "validi": 0,
+        "validi": 1,
         "economici": 0,
         "cari": 0,
-        "mediana_rapporto": null,
-        "mediana_implicito_su_straddle": null
+        "mediana_rapporto": 0.968,
+        "mediana_implicito_su_straddle": 0.324
       }
     ],
     "fotografie": 120,
@@ -952,18 +949,18 @@
         "differenza_punti": 10.8
       }
     ],
-    "secondi": 76.5,
+    "secondi": 33.2,
     "tappe_secondi": {
       "universo": 0.2,
-      "metriche": 5.9,
-      "dolthub": 69.1,
-      "implicito": 69.1,
-      "catene": 73.0,
-      "cancello": 73.4,
-      "prezzi": 76.4,
-      "storico": 76.4,
-      "semaforo_b": 76.4,
-      "registri": 76.5
+      "metriche": 4.1,
+      "dolthub": 25.4,
+      "implicito": 25.4,
+      "catene": 28.1,
+      "cancello": 28.4,
+      "prezzi": 33.1,
+      "storico": 33.1,
+      "semaforo_b": 33.1,
+      "registri": 33.1
     }
   }
 }

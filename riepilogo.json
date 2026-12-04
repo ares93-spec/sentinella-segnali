@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-04 11:38",
+  "generato": "2026-12-04 12:03",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -854,15 +854,15 @@
         "rating_ok": 1684,
         "utili_prossimi_60_giorni": 295,
         "in_finestra": 70,
-        "cancello_ok": 1,
-        "validi": 1,
+        "cancello_ok": 0,
+        "validi": 0,
         "economici": 0,
-        "cari": 1,
+        "cari": 0,
         "dato_non_valido": 24,
         "storico_insufficiente": 0,
         "senza_data_utili": 1705,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 30,
+          "liquidità: forchetta": 31,
           "dato non valido: volatilità di base negativa": 17,
           "liquidità: liquidity rating": 11,
           "dato non valido: varianza dell'evento negativa": 4,
@@ -879,7 +879,7 @@
         "economici": 2,
         "cari": 0,
         "mediana_rapporto": 0.668,
-        "mediana_implicito_su_straddle": 0.745
+        "mediana_implicito_su_straddle": 0.744
       },
       {
         "segmento": "large",
@@ -888,7 +888,7 @@
         "economici": 0,
         "cari": 0,
         "mediana_rapporto": 0.91,
-        "mediana_implicito_su_straddle": 0.693
+        "mediana_implicito_su_straddle": 0.687
       },
       {
         "segmento": "large",
@@ -902,11 +902,11 @@
       {
         "segmento": "small/mid",
         "fascia": "1-3",
-        "validi": 1,
+        "validi": 0,
         "economici": 0,
-        "cari": 1,
-        "mediana_rapporto": 3.341,
-        "mediana_implicito_su_straddle": 0.784
+        "cari": 0,
+        "mediana_rapporto": null,
+        "mediana_implicito_su_straddle": null
       },
       {
         "segmento": "small/mid",
@@ -997,18 +997,18 @@
         "differenza_punti": 10.8
       }
     ],
-    "secondi": 25.7,
+    "secondi": 54.8,
     "tappe_secondi": {
-      "universo": 0.2,
-      "metriche": 5.9,
-      "dolthub": 18.4,
-      "implicito": 18.4,
-      "catene": 21.2,
-      "cancello": 21.6,
-      "prezzi": 25.7,
-      "storico": 25.7,
-      "semaforo_b": 25.7,
-      "registri": 25.7
+      "universo": 0.1,
+      "metriche": 4.7,
+      "dolthub": 46.5,
+      "implicito": 46.5,
+      "catene": 48.6,
+      "cancello": 49.0,
+      "prezzi": 54.7,
+      "storico": 54.7,
+      "semaforo_b": 54.7,
+      "registri": 54.8
     }
   }
 }

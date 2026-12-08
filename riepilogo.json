@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-08 08:05",
+  "generato": "2026-12-08 08:41",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -822,16 +822,16 @@
         "rating_ok": 517,
         "utili_prossimi_60_giorni": 151,
         "in_finestra": 17,
-        "cancello_ok": 5,
-        "validi": 5,
+        "cancello_ok": 7,
+        "validi": 7,
         "economici": 1,
-        "cari": 1,
+        "cari": 2,
         "dato_non_valido": 1,
         "storico_insufficiente": 0,
         "senza_data_utili": 367,
         "esclusi_per_motivo": {
           "liquidità: forchetta": 6,
-          "liquidità: open interest": 5,
+          "liquidità: open interest": 3,
           "dato non valido: volatilità di base negativa": 1
         }
       },
@@ -861,20 +861,20 @@
       {
         "segmento": "large",
         "fascia": "1-3",
-        "validi": 2,
+        "validi": 3,
         "economici": 1,
         "cari": 0,
-        "mediana_rapporto": 0.854,
+        "mediana_rapporto": 0.913,
         "mediana_implicito_su_straddle": 0.752
       },
       {
         "segmento": "large",
         "fascia": "4-7",
-        "validi": 3,
+        "validi": 4,
         "economici": 0,
-        "cari": 1,
-        "mediana_rapporto": 1.051,
-        "mediana_implicito_su_straddle": 0.808
+        "cari": 2,
+        "mediana_rapporto": 1.172,
+        "mediana_implicito_su_straddle": 0.826
       },
       {
         "segmento": "large",
@@ -983,18 +983,18 @@
         "differenza_punti": 11.1
       }
     ],
-    "secondi": 14.5,
+    "secondi": 24.8,
     "tappe_secondi": {
       "universo": 0.3,
-      "metriche": 7.8,
-      "dolthub": 8.5,
-      "implicito": 8.5,
-      "catene": 10.7,
-      "cancello": 10.9,
-      "prezzi": 14.5,
-      "storico": 14.5,
-      "semaforo_b": 14.5,
-      "registri": 14.5
+      "metriche": 7.7,
+      "dolthub": 18.2,
+      "implicito": 18.2,
+      "catene": 21.1,
+      "cancello": 21.7,
+      "prezzi": 24.7,
+      "storico": 24.7,
+      "semaforo_b": 24.7,
+      "registri": 24.8
     }
   }
 }

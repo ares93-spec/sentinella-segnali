@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-09 06:39",
+  "generato": "2026-12-09 07:44",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -777,14 +777,14 @@
         "in_finestra": 14,
         "cancello_ok": 6,
         "validi": 6,
-        "economici": 0,
+        "economici": 1,
         "cari": 2,
         "dato_non_valido": 0,
         "storico_insufficiente": 0,
         "senza_data_utili": 337,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 6,
-          "liquidità: open interest": 2
+          "liquidità: forchetta": 7,
+          "liquidità: open interest": 1
         }
       },
       "small/mid": {
@@ -814,20 +814,20 @@
       {
         "segmento": "large",
         "fascia": "1-3",
-        "validi": 1,
-        "economici": 0,
+        "validi": 2,
+        "economici": 1,
         "cari": 0,
-        "mediana_rapporto": 1.018,
-        "mediana_implicito_su_straddle": 0.779
+        "mediana_rapporto": 0.845,
+        "mediana_implicito_su_straddle": 0.725
       },
       {
         "segmento": "large",
         "fascia": "4-7",
-        "validi": 5,
+        "validi": 4,
         "economici": 0,
         "cari": 2,
-        "mediana_rapporto": 1.136,
-        "mediana_implicito_su_straddle": 0.782
+        "mediana_rapporto": 1.071,
+        "mediana_implicito_su_straddle": 0.784
       },
       {
         "segmento": "large",
@@ -936,18 +936,18 @@
         "differenza_punti": 11.1
       }
     ],
-    "secondi": 39.7,
+    "secondi": 12.8,
     "tappe_secondi": {
-      "universo": 0.3,
-      "metriche": 8.2,
-      "dolthub": 33.7,
-      "implicito": 33.7,
-      "catene": 35.3,
-      "cancello": 35.4,
-      "prezzi": 39.7,
-      "storico": 39.7,
-      "semaforo_b": 39.7,
-      "registri": 39.7
+      "universo": 0.2,
+      "metriche": 7.3,
+      "dolthub": 7.9,
+      "implicito": 7.9,
+      "catene": 9.9,
+      "cancello": 10.1,
+      "prezzi": 12.7,
+      "storico": 12.7,
+      "semaforo_b": 12.7,
+      "registri": 12.8
     }
   }
 }

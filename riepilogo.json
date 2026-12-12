@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-11 22:58",
+  "generato": "2026-12-12 12:01",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -260,24 +260,23 @@
     "regola": "Con 5 sedute alla fine del mese, se SPY meno TLT da inizio mese è sotto il 20% più basso dei mesi passati: compra azioni SPY per circa 3000 $ all'apertura della seduta dopo, stop GTC a -5% dal prezzo pagato, vendi alla chiusura dell'ultima seduta del mese."
   },
   "narrativa": {
-    "generato": "2026-12-11 10:58",
-    "giornata": "2026-12-11",
+    "generato": "2026-12-12 11:23",
+    "giornata": "2026-12-12",
     "come_leggere": "Contesto sulle narrative di mercato, non un segnale operativo. Riportare prima cosa riguarda le posizioni aperte e i segnali degli scanner (posizioni_e_segnali), poi la sintesi e i temi in amplificazione. Il registro dei casi è in raccolta: non trarne conclusioni prima del giudizio. Resoconto completo: segnali/narrativa.md nel repository sentinella-posizioni.",
     "sintesi": [
+      "QQQ (posizione aperta): tema «IA: investimenti e data center» in calo; ricerca «Nvidia stock» al picco",
       "NVDA (posizione aperta): ricerca «Nvidia stock» al picco; operazioni del Congresso",
-      "QQQ (posizione aperta): tema «Bolla e crollo» nascente; ricerca «Nvidia stock» al picco",
-      "SPY (posizione aperta): tema «Bolla e crollo» nascente; tema «Fed e tassi» arrivata alla massa",
-      "Fed e tassi: arrivata alla massa (copertura mondiale doppia del solito) (61 titoli, 2.34× il solito, 11 fonti)",
-      "Inflazione: in amplificazione sulle grandi testate (52 titoli, 2.82× il solito, 11 fonti)",
-      "Difesa e cybersicurezza: in amplificazione sulle grandi testate (12 titoli, 1.78× il solito, 9 fonti)",
-      "Parole nuove in più fonti: «fed hike» (4), «nvidia chip» (3), «fed hikes» (3), «weekly loss» (3)",
-      "Polymarket: «AI bubble burst in 2026?» 66% (+40 pt in un giorno)",
-      "Polymarket: «Jensen Huang announced resignation or removal again by March 31, 2027?» 28% (+9 pt in un giorno)",
+      "Biotech e farmaci: in amplificazione sulle grandi testate (6 titoli, 2.37× il solito, 5 fonti)",
+      "Difesa e cybersicurezza: in amplificazione sulle grandi testate (13 titoli, 1.82× il solito, 9 fonti)",
+      "Petrolio ed energia: in amplificazione sulle grandi testate (32 titoli, 1.57× il solito, 8 fonti)",
+      "Parole nuove in più fonti: «anthropic co-founder» (3), «fed goolsbee» (3), «weekly loss» (3)",
+      "Polymarket: «Iran full airspace closure by December 31?» 66% (+57 pt in un giorno)",
+      "Polymarket: «Israel military action against Syria by December 31, 2026?» 40% (-28 pt in un giorno)",
       "Insider in gruppo: JBS (2 insider, 9.492.210 $), ABTC (2 insider, 6.308.072 $), AUGO (2 insider, 3.596.030 $), AVTR (2 insider, 2.964.094 $)",
-      "Insider che comprano nel calo: APLD (-30% nel mese), ATLO (-12% nel mese), AUGO (-16% nel mese), AVTR (-13% nel mese)",
+      "Insider che comprano nel calo: ABTC (-18% nel mese), AROW (-11% nel mese), ATLO (-14% nel mese), AUGO (-12% nel mese)",
       "Ricerche Google in salita: «Costco stock», «gold price», «Microsoft stock»",
       "Ricerche Google al picco: «Nvidia stock», «bitcoin», «quantum computing»",
-      "Registro dei casi: 16 nuovi casi annotati per il test"
+      "Registro dei casi: 8 nuovi casi annotati per il test"
     ],
     "traguardi": [],
     "stato_test": {
@@ -285,25 +284,25 @@
       "temi_pronti": true,
       "registro": {
         "insider nel calo": {
-          "casi": 124,
-          "chiusi_20": 49,
+          "casi": 130,
+          "chiusi_20": 55,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
-          "diff_20": -0.0503
+          "diff_20": -0.0424
         },
         "insider in gruppo": {
-          "casi": 95,
-          "chiusi_20": 43,
+          "casi": 96,
+          "chiusi_20": 47,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
-          "diff_20": -0.0437
+          "diff_20": -0.0374
         },
         "tema sulle grandi testate": {
-          "casi": 30,
-          "chiusi_20": 17,
+          "casi": 31,
+          "chiusi_20": 18,
           "chiusi_60": 0,
           "giudizio": "in raccolta",
-          "diff_20": -0.1127
+          "diff_20": -0.1161
         },
         "tema nascente": {
           "casi": 16,
@@ -337,84 +336,80 @@
     },
     "temi_in_crescita": [
       {
-        "tema": "Fed e tassi",
-        "fase": "arrivata alla massa (copertura mondiale doppia del solito)",
-        "titoli": 61,
-        "rapporto": 2.34,
-        "esempio": "\"Trading Turds\": Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It \"Noxious Poison.\" Will The Latest Fed Hike Prove Munger Righ"
-      },
-      {
-        "tema": "Inflazione",
+        "tema": "Biotech e farmaci",
         "fase": "in amplificazione sulle grandi testate",
-        "titoli": 52,
-        "rapporto": 2.82,
-        "esempio": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief"
+        "titoli": 6,
+        "rapporto": 2.37,
+        "esempio": "Health Care Roundup: Market Talk"
       },
       {
         "tema": "Difesa e cybersicurezza",
         "fase": "in amplificazione sulle grandi testate",
-        "titoli": 12,
-        "rapporto": 1.78,
-        "esempio": "Cybersecurity Stock Sell-Off Ripples Across the S&P 500: What Triggered It"
+        "titoli": 13,
+        "rapporto": 1.82,
+        "esempio": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days"
       },
       {
-        "tema": "Bolla e crollo",
-        "fase": "nascente (origine o social, non ancora sulle testate)",
-        "titoli": 30,
-        "rapporto": 1.53,
-        "esempio": "Michael Burry Says He’ll Buy More BIRK Stock After 23% Crash – Adds Birkenstock’s Problem Is ‘In The US Primarily’"
+        "tema": "Petrolio ed energia",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 32,
+        "rapporto": 1.57,
+        "esempio": "From nurses to oil rig crews: The most stressful jobs and the 10 most overworked states"
       }
     ],
     "narrative_emergenti": [
       {
-        "parole": "fed hike",
-        "fonti": 4,
-        "esempio": "\"Trading Turds\": Charlie Munger Was Never Shy About Bashing Bitcoin, Calling It \"Noxious Poison.\" Will The Latest Fed Hike Prove Munger Righ"
+        "parole": "anthropic co-founder",
+        "fonti": 3,
+        "esempio": "Anthropic co-founder Brown confirms donation of shares to Trump accounts"
       },
       {
-        "parole": "nvidia chip",
+        "parole": "fed goolsbee",
         "fonti": 3,
-        "esempio": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more"
-      },
-      {
-        "parole": "fed hikes",
-        "fonti": 3,
-        "esempio": "Inflation report will land a day after Fed hikes rates"
+        "esempio": "Fed’s Goolsbee Says Data Center Inflation Is ‘Starting To Spread Out’ — Warns Rate-Hike Path Could Get Steeper"
       },
       {
         "parole": "weekly loss",
         "fonti": 3,
-        "esempio": "Gold Headed for Weekly Loss on Hawkish Interest-Rate Outlook"
-      },
-      {
-        "parole": "kevin warsh",
-        "fonti": 3,
-        "esempio": "Kevin Warsh’s press conference this week was his sharpest yet as Fed chairman. Read more in today’s WSJ Economics newsletter:"
-      },
-      {
-        "parole": "fed signals",
-        "fonti": 3,
-        "esempio": "Stocks slide and dollar surges after Fed signals further rate rises"
+        "esempio": "Tech’s Relief Rally Can’t Erase a Big Weekly Loss | Review & Preview Dec. 11"
       }
     ],
     "mercati_previsione_mosse": [
       {
         "mercato": "Polymarket",
+        "domanda": "Iran full airspace closure by December 31?",
+        "prob": 0.655,
+        "var_giorno": 0.57
+      },
+      {
+        "mercato": "Polymarket",
+        "domanda": "Israel military action against Syria by December 31, 2026?",
+        "prob": 0.395,
+        "var_giorno": -0.285
+      },
+      {
+        "mercato": "Polymarket",
         "domanda": "AI bubble burst in 2026?",
-        "prob": 0.663,
-        "var_giorno": 0.402
+        "prob": 0.489,
+        "var_giorno": -0.174
       },
       {
         "mercato": "Polymarket",
-        "domanda": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-        "prob": 0.285,
-        "var_giorno": 0.09
+        "domanda": "Russia x Ukraine ceasefire by December 31, 2027?",
+        "prob": 0.34,
+        "var_giorno": -0.165
       },
       {
         "mercato": "Polymarket",
-        "domanda": "US announces end of Iranian blockade by January 31, 2027?",
-        "prob": 0.155,
-        "var_giorno": -0.09
+        "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
+        "prob": 0.115,
+        "var_giorno": -0.14
+      },
+      {
+        "mercato": "Polymarket",
+        "domanda": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "prob": 0.235,
+        "var_giorno": -0.08
       }
     ],
     "insider_gruppi": [
@@ -428,8 +423,8 @@
           "Batista Joesley Mendonca (consigliere)",
           "Batista Wesley Mendonca (consigliere)"
         ],
-        "rendimento_1m": 0.023,
-        "dal_massimo_12m": -0.256,
+        "rendimento_1m": 0.004,
+        "dal_massimo_12m": -0.267,
         "sopra_media200": false,
         "sp500": false
       },
@@ -443,8 +438,8 @@
           "Busch Richard (consigliere)",
           "Mateen Justin (consigliere)"
         ],
-        "rendimento_1m": -0.08,
-        "dal_massimo_12m": -0.844,
+        "rendimento_1m": -0.183,
+        "dal_massimo_12m": -0.857,
         "sopra_media200": false,
         "sp500": false
       },
@@ -458,8 +453,8 @@
           "Fenn Richmond Lee (consigliere)",
           "Sousa Mauad Bruno (consigliere)"
         ],
-        "rendimento_1m": -0.158,
-        "dal_massimo_12m": -0.36,
+        "rendimento_1m": -0.125,
+        "dal_massimo_12m": -0.335,
         "sopra_media200": false,
         "sp500": false
       },
@@ -473,8 +468,8 @@
           "LUCIER GREGORY T (consigliere)",
           "MEHRA SANJEEV K (consigliere)"
         ],
-        "rendimento_1m": -0.131,
-        "dal_massimo_12m": -0.217,
+        "rendimento_1m": -0.147,
+        "dal_massimo_12m": -0.224,
         "sopra_media200": true,
         "sp500": false
       },
@@ -489,8 +484,8 @@
           "Goncalves Celso L Jr (consigliere, President and CFO)",
           "Koci Keith (EVP & President, CC Services)"
         ],
-        "rendimento_1m": -0.157,
-        "dal_massimo_12m": -0.282,
+        "rendimento_1m": -0.207,
+        "dal_massimo_12m": -0.309,
         "sopra_media200": false,
         "sp500": false
       },
@@ -504,7 +499,7 @@
           "Kaplan Jordan L (consigliere, Chairman and CEO)",
           "Panzer Kenneth M (consigliere, President and COO)"
         ],
-        "rendimento_1m": -0.041,
+        "rendimento_1m": -0.043,
         "dal_massimo_12m": -0.233,
         "sopra_media200": false,
         "sp500": false
@@ -512,50 +507,50 @@
     ],
     "insider_nel_calo": [
       {
-        "ticker": "APLD",
-        "rendimento_1m": -0.302,
-        "dal_massimo_12m": -0.766,
+        "ticker": "ABTC",
+        "rendimento_1m": -0.183,
+        "dal_massimo_12m": -0.857,
+        "sopra_media200": false,
+        "sp500": false
+      },
+      {
+        "ticker": "AROW",
+        "rendimento_1m": -0.114,
+        "dal_massimo_12m": -0.182,
         "sopra_media200": false,
         "sp500": false
       },
       {
         "ticker": "ATLO",
-        "rendimento_1m": -0.117,
-        "dal_massimo_12m": -0.138,
+        "rendimento_1m": -0.14,
+        "dal_massimo_12m": -0.16,
         "sopra_media200": false,
         "sp500": false
       },
       {
         "ticker": "AUGO",
-        "rendimento_1m": -0.158,
-        "dal_massimo_12m": -0.36,
+        "rendimento_1m": -0.125,
+        "dal_massimo_12m": -0.335,
         "sopra_media200": false,
         "sp500": false
       },
       {
         "ticker": "AVTR",
-        "rendimento_1m": -0.131,
-        "dal_massimo_12m": -0.217,
+        "rendimento_1m": -0.147,
+        "dal_massimo_12m": -0.224,
         "sopra_media200": true,
         "sp500": false
       },
       {
-        "ticker": "BKV",
-        "rendimento_1m": -0.42,
-        "dal_massimo_12m": -0.658,
+        "ticker": "BG",
+        "rendimento_1m": -0.117,
+        "dal_massimo_12m": -0.322,
         "sopra_media200": false,
-        "sp500": false
-      },
-      {
-        "ticker": "BMNR",
-        "rendimento_1m": -0.355,
-        "dal_massimo_12m": -0.696,
-        "sopra_media200": false,
-        "sp500": false
+        "sp500": true
       }
     ],
     "congresso_vertici": [],
-    "congresso_comunicazioni": 22,
+    "congresso_comunicazioni": 18,
     "presidente_nuove_comunicazioni": 0,
     "trends": {
       "settimana": "2026-11-29",
@@ -604,15 +599,14 @@
     ],
     "posizioni_e_segnali": [
       {
-        "ticker": "NVDA",
+        "ticker": "SPY",
         "origine": "posizione aperta",
         "da_notare": [
-          "ricerca «Nvidia stock» al picco",
-          "operazioni del Congresso"
+          "niente di nuovo"
         ],
-        "mese": -0.255,
+        "mese": -0.072,
         "sopra_media200": false,
-        "vol_implicita": null
+        "vol_implicita": 21.2
       },
       {
         "ticker": "VST",
@@ -620,9 +614,20 @@
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": 0.003,
+        "mese": -0.06,
         "sopra_media200": false,
-        "vol_implicita": null
+        "vol_implicita": 54.4
+      },
+      {
+        "ticker": "QQQ",
+        "origine": "posizione aperta",
+        "da_notare": [
+          "tema «IA: investimenti e data center» in calo",
+          "ricerca «Nvidia stock» al picco"
+        ],
+        "mese": -0.072,
+        "sopra_media200": false,
+        "vol_implicita": 29.3
       },
       {
         "ticker": "GOOGL",
@@ -630,31 +635,20 @@
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": -0.053,
+        "mese": -0.083,
         "sopra_media200": false,
-        "vol_implicita": null
+        "vol_implicita": 40.8
       },
       {
-        "ticker": "QQQ",
+        "ticker": "NVDA",
         "origine": "posizione aperta",
         "da_notare": [
-          "tema «Bolla e crollo» nascente",
-          "ricerca «Nvidia stock» al picco"
+          "ricerca «Nvidia stock» al picco",
+          "operazioni del Congresso"
         ],
-        "mese": -0.062,
+        "mese": -0.265,
         "sopra_media200": false,
-        "vol_implicita": null
-      },
-      {
-        "ticker": "SPY",
-        "origine": "posizione aperta",
-        "da_notare": [
-          "tema «Bolla e crollo» nascente",
-          "tema «Fed e tassi» arrivata alla massa"
-        ],
-        "mese": -0.062,
-        "sopra_media200": false,
-        "vol_implicita": null
+        "vol_implicita": 62.6
       },
       {
         "ticker": "AAOI",
@@ -662,50 +656,42 @@
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": -0.287,
+        "mese": -0.374,
         "sopra_media200": false,
-        "vol_implicita": null
+        "vol_implicita": 117.0
       }
     ],
     "registro_casi": {
       "nuovi_oggi": [
-        "tema arrivato alla massa: Fed e tassi → TLT",
-        "tema sulle grandi testate: Inflazione → TIP",
-        "tema nascente: Bolla e crollo → SPY",
-        "insider in gruppo: CLF → CLF",
-        "insider in gruppo: BKV → BKV",
-        "insider in gruppo: MTDR → MTDR",
-        "insider nel calo: ATLO → ATLO",
-        "insider nel calo: BKV → BKV",
-        "insider nel calo: CAL → CAL",
-        "insider nel calo: CLF → CLF",
-        "insider nel calo: DLX → DLX",
-        "insider nel calo: ECVT → ECVT",
-        "insider nel calo: FRST → FRST",
-        "insider nel calo: ISTR → ISTR",
-        "insider nel calo: SCM → SCM",
-        "insider nel calo: SKYD → SKYD"
+        "tema sulle grandi testate: Petrolio ed energia → XLE",
+        "insider in gruppo: PFLT → PFLT",
+        "insider nel calo: AROW → AROW",
+        "insider nel calo: BWFG → BWFG",
+        "insider nel calo: BY → BY",
+        "insider nel calo: MTDR → MTDR",
+        "insider nel calo: QCRH → QCRH",
+        "insider nel calo: SF → SF"
       ],
       "bilancio": [
         {
           "tipo": "insider nel calo",
-          "casi": 124,
-          "chiusi_20": 49,
-          "diff_20": -0.0503,
+          "casi": 130,
+          "chiusi_20": 55,
+          "diff_20": -0.0424,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "insider in gruppo",
-          "casi": 95,
-          "chiusi_20": 43,
-          "diff_20": -0.0437,
+          "casi": 96,
+          "chiusi_20": 47,
+          "diff_20": -0.0374,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "tema sulle grandi testate",
-          "casi": 30,
-          "chiusi_20": 17,
-          "diff_20": -0.1127,
+          "casi": 31,
+          "chiusi_20": 18,
+          "diff_20": -0.1161,
           "giudizio": "in raccolta"
         },
         {
@@ -739,6 +725,7 @@
       ]
     },
     "fonti_non_raggiungibili": [
+      "Fed, comunicati",
       "Yahoo Finance",
       "r/wallstreetbets",
       "r/stocks",
@@ -746,21 +733,20 @@
       "r/options",
       "r/StockMarket",
       "r/Economics",
-      "GDELT (Inflazione)",
-      "GDELT (Bolla e crollo)"
+      "GDELT (Biotech e farmaci)"
     ]
   },
   "radar_movimenti": {
     "stato": "in prova, solo registro",
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "completo": true,
     "problemi": {
       "dati_non_validi": {
-        "volatilità di base negativa": 10,
-        "varianza dell'evento negativa": 4,
+        "volatilità di base negativa": 8,
+        "varianza dell'evento negativa": 5,
         "meno di due scadenze che contengono l'evento": 1
       },
-      "orario_ignoto": "19 titoli nella finestra senza orario (trattati come prima dell'apertura)"
+      "orario_ignoto": "21 titoli nella finestra senza orario (trattati come prima dell'apertura)"
     },
     "nota": "Solo informazione per l'agente: nessun ordine e nessuna regola nuova. Piano: strategia/piano-radar-movimenti.md",
     "soglie": {
@@ -790,7 +776,7 @@
         "universo": 518,
         "con_metriche": 518,
         "rating_ok": 517,
-        "utili_prossimi_60_giorni": 293,
+        "utili_prossimi_60_giorni": 298,
         "in_finestra": 13,
         "cancello_ok": 3,
         "validi": 3,
@@ -798,29 +784,30 @@
         "cari": 0,
         "dato_non_valido": 0,
         "storico_insufficiente": 0,
-        "senza_data_utili": 225,
+        "senza_data_utili": 220,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 10
+          "liquidità: forchetta": 9,
+          "liquidità: open interest": 1
         }
       },
       "small/mid": {
         "universo": 2000,
         "con_metriche": 2000,
-        "rating_ok": 1679,
-        "utili_prossimi_60_giorni": 514,
-        "in_finestra": 40,
+        "rating_ok": 1681,
+        "utili_prossimi_60_giorni": 528,
+        "in_finestra": 42,
         "cancello_ok": 1,
         "validi": 1,
         "economici": 0,
         "cari": 0,
-        "dato_non_valido": 15,
+        "dato_non_valido": 14,
         "storico_insufficiente": 0,
-        "senza_data_utili": 1486,
+        "senza_data_utili": 1472,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 14,
-          "dato non valido: volatilità di base negativa": 10,
-          "liquidità: liquidity rating": 9,
-          "dato non valido: varianza dell'evento negativa": 4,
+          "liquidità: forchetta": 19,
+          "dato non valido: volatilità di base negativa": 8,
+          "liquidità: liquidity rating": 7,
+          "dato non valido: varianza dell'evento negativa": 5,
           "liquidità: open interest": 1,
           "dato non valido: meno di due scadenze che contengono l'evento": 1
         }
@@ -830,20 +817,20 @@
       {
         "segmento": "large",
         "fascia": "1-3",
-        "validi": 2,
+        "validi": 1,
         "economici": 0,
         "cari": 0,
-        "mediana_rapporto": 0.972,
-        "mediana_implicito_su_straddle": 0.881
+        "mediana_rapporto": 0.867,
+        "mediana_implicito_su_straddle": 0.795
       },
       {
         "segmento": "large",
         "fascia": "4-7",
-        "validi": 1,
+        "validi": 2,
         "economici": 0,
         "cari": 0,
-        "mediana_rapporto": 0.93,
-        "mediana_implicito_su_straddle": 0.807
+        "mediana_rapporto": 0.842,
+        "mediana_implicito_su_straddle": 0.725
       },
       {
         "segmento": "large",
@@ -878,16 +865,12 @@
         "validi": 1,
         "economici": 0,
         "cari": 0,
-        "mediana_rapporto": 1.194,
-        "mediana_implicito_su_straddle": 0.724
+        "mediana_rapporto": 1.17,
+        "mediana_implicito_su_straddle": 0.709
       }
     ],
-    "fotografie": 53,
-    "registro_eventi": {
-      "righe": 2630,
-      "misurati": 1979,
-      "misurati_stasera": 37
-    },
+    "fotografie": 55,
+    "registro_eventi": "non aggiornato: prima della chiusura, giorno senza seduta o taratura",
     "verdetto_per_fascia": [
       {
         "segmento": "large",
@@ -956,18 +939,18 @@
         "differenza_punti": 10.9
       }
     ],
-    "secondi": 13.2,
+    "secondi": 78.2,
     "tappe_secondi": {
       "universo": 0.2,
-      "metriche": 6.0,
-      "dolthub": 7.5,
-      "implicito": 7.6,
-      "catene": 8.9,
-      "cancello": 9.1,
-      "prezzi": 12.3,
-      "storico": 12.3,
-      "semaforo_b": 12.3,
-      "registri": 13.2
+      "metriche": 11.7,
+      "dolthub": 74.1,
+      "implicito": 74.1,
+      "catene": 75.4,
+      "cancello": 75.6,
+      "prezzi": 78.2,
+      "storico": 78.2,
+      "semaforo_b": 78.2,
+      "registri": 78.2
     }
   }
 }

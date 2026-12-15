@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-14 22:58",
+  "generato": "2026-12-15 16:23",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -8,7 +8,7 @@
         "indice": 30.0,
         "sopra_soglia": false
       },
-      "dati_al": "2026-12-14",
+      "dati_al": "2026-12-15",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
@@ -16,9 +16,9 @@
           "strike": 670.0,
           "scadenza": "2027-02-19",
           "pagato": 29.17,
-          "valore_medio": 14.23,
+          "valore_medio": 14.24,
           "risultato_pct": -51.2,
-          "giorni_alla_scadenza": 67,
+          "giorni_alla_scadenza": 66,
           "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
         },
         {
@@ -26,9 +26,9 @@
           "strike": 710.0,
           "scadenza": "2027-02-19",
           "pagato": 27.75,
-          "valore_medio": 4.07,
-          "risultato_pct": -85.3,
-          "giorni_alla_scadenza": 67,
+          "valore_medio": 3.97,
+          "risultato_pct": -85.7,
+          "giorni_alla_scadenza": 66,
           "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
         }
       ],
@@ -38,98 +38,98 @@
         {
           "etf": "XLP",
           "nome": "Consumi di base",
-          "prezzo": 89.05,
+          "prezzo": 88.82,
           "massimo_55s": 92.68,
-          "distanza_dal_massimo": -3.9,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": -2.2,
-          "rialzo_6m": 5.6,
+          "distanza_dal_massimo": -4.2,
+          "sedute_dall_ultimo_massimo": 7,
+          "rialzo_1m": -3.8,
+          "rialzo_6m": 5.2,
           "sopra_media50": false,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-10-16T00:00:00.000",
-          "sedute_dal_segnale": 40,
+          "sedute_dal_segnale": 41,
           "segnale_oggi": false
         },
         {
           "etf": "IBB",
           "nome": "Biotech grandi",
-          "prezzo": 217.43,
+          "prezzo": 216.97,
           "massimo_55s": 228.32,
-          "distanza_dal_massimo": -4.8,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": 1.9,
-          "rialzo_6m": 26.3,
+          "distanza_dal_massimo": -5.0,
+          "sedute_dall_ultimo_massimo": 7,
+          "rialzo_1m": 2.1,
+          "rialzo_6m": 26.6,
           "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 27,
+          "sedute_dal_segnale": 28,
           "segnale_oggi": false
         },
         {
           "etf": "XBI",
           "nome": "Biotech piccole",
-          "prezzo": 155.89,
+          "prezzo": 156.36,
           "massimo_55s": 164.62,
-          "distanza_dal_massimo": -5.3,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": 3.1,
-          "rialzo_6m": 14.4,
+          "distanza_dal_massimo": -5.0,
+          "sedute_dall_ultimo_massimo": 7,
+          "rialzo_1m": 3.9,
+          "rialzo_6m": 15.6,
           "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-12-02T00:00:00.000",
-          "sedute_dal_segnale": 8,
-          "segnale_oggi": false
-        },
-        {
-          "etf": "XLY",
-          "nome": "Consumi discrezionali",
-          "prezzo": 115.43,
-          "massimo_55s": 122.33,
-          "distanza_dal_massimo": -5.6,
-          "sedute_dall_ultimo_massimo": 27,
-          "rialzo_1m": -4.2,
-          "rialzo_6m": -2.2,
-          "sopra_media50": false,
-          "ok_massimo": false,
-          "ok_mercato": false,
-          "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 27,
+          "sedute_dal_segnale": 9,
           "segnale_oggi": false
         },
         {
           "etf": "XLU",
           "nome": "Utility",
-          "prezzo": 42.15,
+          "prezzo": 42.27,
           "massimo_55s": 44.65,
-          "distanza_dal_massimo": -5.6,
-          "sedute_dall_ultimo_massimo": 7,
-          "rialzo_1m": -3.8,
-          "rialzo_6m": -4.5,
+          "distanza_dal_massimo": -5.3,
+          "sedute_dall_ultimo_massimo": 8,
+          "rialzo_1m": -4.0,
+          "rialzo_6m": -4.9,
           "sopra_media50": false,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-09T00:00:00.000",
-          "sedute_dal_segnale": 24,
+          "sedute_dal_segnale": 25,
+          "segnale_oggi": false
+        },
+        {
+          "etf": "XLY",
+          "nome": "Consumi discrezionali",
+          "prezzo": 115.6,
+          "massimo_55s": 122.33,
+          "distanza_dal_massimo": -5.5,
+          "sedute_dall_ultimo_massimo": 28,
+          "rialzo_1m": -3.7,
+          "rialzo_6m": -2.0,
+          "sopra_media50": false,
+          "ok_massimo": false,
+          "ok_mercato": false,
+          "ultimo_segnale": "2026-11-04T00:00:00.000",
+          "sedute_dal_segnale": 28,
           "segnale_oggi": false
         }
       ]
     },
     "rimbalzo": {
-      "dati_al": "2026-12-14",
+      "dati_al": "2026-12-15",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
           "etf": "SPY",
           "spread": "740/760",
           "scadenza": "2026-12-31",
-          "prezzo": 697.43,
+          "prezzo": 696.31,
           "pagato": 10.13,
-          "valore": 0.38,
-          "risultato_pct": -96,
-          "giorni": 17,
+          "valore": 0.25,
+          "risultato_pct": -98,
+          "giorni": 16,
           "azione": "tieni fino alla scadenza"
         }
       ],
@@ -139,11 +139,23 @@
         {
           "etf": "XLF",
           "nome": "Finanziari",
-          "prezzo": 53.66,
-          "rsi2": 0.8,
+          "prezzo": 53.19,
+          "rsi2": 0.4,
+          "sedute_in_calo": 5,
+          "var_3gg": -2.7,
+          "dist_media200": -1.7,
+          "sopra_media200": false,
+          "segnale": false,
+          "motivo": "RSI 2 a 0, 5 sedute in calo"
+        },
+        {
+          "etf": "EFA",
+          "nome": "Paesi sviluppati ex USA",
+          "prezzo": 96.32,
+          "rsi2": 0.9,
           "sedute_in_calo": 4,
-          "var_3gg": -4.5,
-          "dist_media200": -0.8,
+          "var_3gg": -2.2,
+          "dist_media200": -6.0,
           "sopra_media200": false,
           "segnale": false,
           "motivo": "RSI 2 a 1, 4 sedute in calo"
@@ -151,66 +163,54 @@
         {
           "etf": "XLE",
           "nome": "Energia",
-          "prezzo": 58.28,
-          "rsi2": 1.6,
-          "sedute_in_calo": 3,
-          "var_3gg": -7.2,
-          "dist_media200": -2.6,
+          "prezzo": 57.89,
+          "rsi2": 1.2,
+          "sedute_in_calo": 4,
+          "var_3gg": -6.3,
+          "dist_media200": -3.3,
           "sopra_media200": false,
           "segnale": false,
-          "motivo": "RSI 2 a 2, 3 sedute in calo"
-        },
-        {
-          "etf": "XLP",
-          "nome": "Consumi di base",
-          "prezzo": 89.05,
-          "rsi2": 1.9,
-          "sedute_in_calo": 6,
-          "var_3gg": -2.6,
-          "dist_media200": 5.3,
-          "sopra_media200": true,
-          "segnale": false,
-          "motivo": "RSI 2 a 2, 6 sedute in calo"
-        },
-        {
-          "etf": "EFA",
-          "nome": "Paesi sviluppati ex USA",
-          "prezzo": 97.53,
-          "rsi2": 2.2,
-          "sedute_in_calo": 3,
-          "var_3gg": -4.2,
-          "dist_media200": -4.9,
-          "sopra_media200": false,
-          "segnale": false,
-          "motivo": "RSI 2 a 2, 3 sedute in calo"
+          "motivo": "RSI 2 a 1, 4 sedute in calo"
         },
         {
           "etf": "XLV",
           "nome": "Salute",
-          "prezzo": 178.4,
-          "rsi2": 2.4,
-          "sedute_in_calo": 6,
-          "var_3gg": -2.9,
-          "dist_media200": 10.1,
+          "prezzo": 177.14,
+          "rsi2": 1.2,
+          "sedute_in_calo": 7,
+          "var_3gg": -1.4,
+          "dist_media200": 9.2,
           "sopra_media200": true,
           "segnale": false,
-          "motivo": "RSI 2 a 2, 6 sedute in calo"
+          "motivo": "RSI 2 a 1, 7 sedute in calo"
+        },
+        {
+          "etf": "XLP",
+          "nome": "Consumi di base",
+          "prezzo": 88.82,
+          "rsi2": 1.3,
+          "sedute_in_calo": 7,
+          "var_3gg": -1.2,
+          "dist_media200": 5.0,
+          "sopra_media200": true,
+          "segnale": false,
+          "motivo": "RSI 2 a 1, 7 sedute in calo"
         }
       ]
     }
   },
   "correzioni": {
-    "dati_al": "2026-12-14",
+    "dati_al": "2026-12-15",
     "semaforo": "R2",
     "significato": "giallo: sotto la media a 200, lavoro stabile. Put spread fermi, si prepara l'acquisto (L1, L2)",
-    "spx": 6984.58,
-    "media200": 7374.58,
-    "distanza_media200_pct": -5.3,
+    "spx": 6972.07,
+    "media200": 7375.03,
+    "distanza_media200_pct": -5.5,
     "media200_in_calo": false,
-    "media50": 7494.91,
-    "calo_dal_massimo_52s_pct": -10.7,
-    "sedute_dal_massimo": 48,
-    "vix": 24.61,
+    "media50": 7478.88,
+    "calo_dal_massimo_52s_pct": -10.8,
+    "sedute_dal_massimo": 49,
+    "vix": 24.57,
     "vix_max_60_sedute": 35.89,
     "vix_sopra_40_nelle_ultime_120": false,
     "disoccupazione": {
@@ -221,21 +221,19 @@
       "in_salita": false
     },
     "segnali_attivi": [],
-    "avvisi": [
-      "S&P oltre il 10% sotto il massimo a 52 settimane (48 sedute dal massimo)"
-    ],
+    "avvisi": [],
     "ampiezza": "non ancora calcolata (regola in prova da aggiungere)",
     "regole": "Operative: L1, L2, L3. In prova, solo registro: S2 (correzioni/registro.csv). un contratto XSP, circa il 3% del conto (900 $ su 30.000 $); una posizione per regola, tre al massimo",
     "report": "https://claude.ai/artifact/1zifTFsi8fAVzHz2gLhxZA"
   },
   "fine_mese": {
-    "dati_al": "2026-12-14",
-    "spy": 697.43,
-    "sedute_alla_fine_del_mese": 12,
+    "dati_al": "2026-12-15",
+    "spy": 697.02,
+    "sedute_alla_fine_del_mese": 11,
     "ultima_seduta": "2026-12-31",
     "azioni_da_comprare": 0,
     "stop_indicativo": null,
-    "spy_meno_tlt_da_inizio_mese_pct": -6.26,
+    "spy_meno_tlt_da_inizio_mese_pct": -5.99,
     "soglia_pct": -3.04,
     "giorno_del_segnale": false,
     "segnale_attivo": false,
@@ -243,56 +241,61 @@
     "regola": "Con 5 sedute alla fine del mese, se SPY meno TLT da inizio mese è sotto il 20% più basso dei mesi passati: compra azioni SPY per circa 3000 $ all'apertura della seduta dopo, stop GTC a -5% dal prezzo pagato, vendi alla chiusura dell'ultima seduta del mese."
   },
   "narrativa": {
-    "generato": "2026-12-12 11:23",
-    "giornata": "2026-12-12",
+    "generato": "2026-12-15 15:54",
+    "giornata": "2026-12-15",
     "come_leggere": "Contesto sulle narrative di mercato, non un segnale operativo. Riportare prima cosa riguarda le posizioni aperte e i segnali degli scanner (posizioni_e_segnali), poi la sintesi e i temi in amplificazione. Il registro dei casi è in raccolta: non trarne conclusioni prima del giudizio. Resoconto completo: segnali/narrativa.md nel repository sentinella-posizioni.",
     "sintesi": [
-      "QQQ (posizione aperta): tema «IA: investimenti e data center» in calo; ricerca «Nvidia stock» al picco",
-      "NVDA (posizione aperta): ricerca «Nvidia stock» al picco; operazioni del Congresso",
-      "Biotech e farmaci: in amplificazione sulle grandi testate (6 titoli, 2.37× il solito, 5 fonti)",
-      "Difesa e cybersicurezza: in amplificazione sulle grandi testate (13 titoli, 1.82× il solito, 9 fonti)",
-      "Petrolio ed energia: in amplificazione sulle grandi testate (32 titoli, 1.57× il solito, 8 fonti)",
-      "Parole nuove in più fonti: «anthropic co-founder» (3), «fed goolsbee» (3), «weekly loss» (3)",
-      "Polymarket: «Iran full airspace closure by December 31?» 66% (+57 pt in un giorno)",
-      "Polymarket: «Israel military action against Syria by December 31, 2026?» 40% (-28 pt in un giorno)",
-      "Insider in gruppo: JBS (2 insider, 9.492.210 $), ABTC (2 insider, 6.308.072 $), AUGO (2 insider, 3.596.030 $), AVTR (2 insider, 2.964.094 $)",
-      "Insider che comprano nel calo: ABTC (-18% nel mese), AROW (-11% nel mese), ATLO (-14% nel mese), AUGO (-12% nel mese)",
+      "🏁 Registro dei casi, «tema nascente»: 11 casi chiusi a 20 sedute (soglia 10; il giudizio arriva a 30).",
+      "QQQ (posizione aperta): tema «Bolla e crollo» in calo; ricerca «Nvidia stock» in partenza",
+      "SPY (posizione aperta): tema «Bolla e crollo» in calo; tema «Fed e tassi» in calo",
+      "NVDA (posizione aperta): ricerca «Nvidia stock» in partenza; operazioni del Congresso",
+      "Dazi e commercio: in amplificazione sulle grandi testate (14 titoli, 2.16× il solito, 5 fonti)",
+      "Metalli e miniere: in amplificazione sulle grandi testate (22 titoli, 1.77× il solito, 11 fonti)",
+      "Difesa e cybersicurezza: in amplificazione sulle grandi testate (12 titoli, 1.6× il solito, 7 fonti)",
+      "Parole nuove in più fonti: «trade deal» (4), «gold reserves» (4), «oracle earnings» (3), «futures rise» (3)",
+      "Polymarket: «Iran full airspace closure by December 31?» 5% (-61 pt in un giorno)",
+      "Polymarket: «AI bubble burst in 2026?» 74% (+25 pt in un giorno)",
+      "Insider in gruppo: JBS (2 insider, 9.492.210 $), ABTC (2 insider, 6.308.072 $), LRN (2 insider, 5.252.860 $), AVTR (2 insider, 2.964.094 $)",
+      "Insider che comprano nel calo: ABTC (-17% nel mese), ATLO (-15% nel mese), AVTR (-16% nel mese), BKV (-41% nel mese)",
+      "Ricerche Google in partenza: «Nvidia stock»",
       "Ricerche Google in salita: «Costco stock», «gold price», «Microsoft stock»",
-      "Ricerche Google al picco: «Nvidia stock», «bitcoin», «quantum computing»",
-      "Registro dei casi: 8 nuovi casi annotati per il test"
+      "Ricerche Google al picco: «bitcoin», «quantum computing»",
+      "Registro dei casi: 15 nuovi casi annotati per il test"
     ],
-    "traguardi": [],
+    "traguardi": [
+      "Registro dei casi, «tema nascente»: 11 casi chiusi a 20 sedute (soglia 10; il giudizio arriva a 30)."
+    ],
     "stato_test": {
       "temi_giorni_storico": 20,
       "temi_pronti": true,
       "registro": {
         "insider nel calo": {
-          "casi": 130,
-          "chiusi_20": 55,
+          "casi": 137,
+          "chiusi_20": 60,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
-          "diff_20": -0.0424
+          "diff_20": -0.0455
         },
         "insider in gruppo": {
-          "casi": 96,
-          "chiusi_20": 47,
+          "casi": 100,
+          "chiusi_20": 53,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
-          "diff_20": -0.0374
+          "diff_20": -0.041
         },
         "tema sulle grandi testate": {
-          "casi": 31,
-          "chiusi_20": 18,
+          "casi": 34,
+          "chiusi_20": 19,
           "chiusi_60": 0,
           "giudizio": "in raccolta",
-          "diff_20": -0.1161
+          "diff_20": -0.1064
         },
         "tema nascente": {
           "casi": 16,
-          "chiusi_20": 8,
+          "chiusi_20": 11,
           "chiusi_60": 0,
           "giudizio": "in raccolta",
-          "diff_20": -0.0437
+          "diff_20": -0.0393
         },
         "ricerca in salita": {
           "casi": 7,
@@ -314,85 +317,121 @@
           "chiusi_60": 0,
           "giudizio": "in raccolta",
           "diff_20": -0.0051
+        },
+        "ricerca in partenza": {
+          "casi": 1,
+          "chiusi_20": 0,
+          "chiusi_60": 0,
+          "giudizio": "in raccolta",
+          "diff_20": null
         }
       }
     },
     "temi_in_crescita": [
       {
-        "tema": "Biotech e farmaci",
+        "tema": "Dazi e commercio",
         "fase": "in amplificazione sulle grandi testate",
-        "titoli": 6,
-        "rapporto": 2.37,
-        "esempio": "Health Care Roundup: Market Talk"
+        "titoli": 14,
+        "rapporto": 2.16,
+        "esempio": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening Ameri"
+      },
+      {
+        "tema": "Metalli e miniere",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 22,
+        "rapporto": 1.77,
+        "esempio": "Basic Materials Roundup: Market Talk"
       },
       {
         "tema": "Difesa e cybersicurezza",
         "fase": "in amplificazione sulle grandi testate",
-        "titoli": 13,
-        "rapporto": 1.82,
-        "esempio": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days"
+        "titoli": 12,
+        "rapporto": 1.6,
+        "esempio": "Cybersecurity Stocks: The Next Victims of the AI Revolution?"
       },
       {
-        "tema": "Petrolio ed energia",
+        "tema": "Dollaro e valute",
         "fase": "in amplificazione sulle grandi testate",
-        "titoli": 32,
+        "titoli": 20,
         "rapporto": 1.57,
-        "esempio": "From nurses to oil rig crews: The most stressful jobs and the 10 most overworked states"
+        "esempio": "Tomorrow’s Forecast: Currency and Commodities Preview"
+      },
+      {
+        "tema": "Biotech e farmaci",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 4,
+        "rapporto": 1.56,
+        "esempio": "AstraZeneca verso l’acquisizione di Rhythm Pharmaceuticals per 10,5 miliardi"
       }
     ],
     "narrative_emergenti": [
       {
-        "parole": "anthropic co-founder",
-        "fonti": 3,
-        "esempio": "Anthropic co-founder Brown confirms donation of shares to Trump accounts"
+        "parole": "trade deal",
+        "fonti": 4,
+        "esempio": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening Ameri"
       },
       {
-        "parole": "fed goolsbee",
-        "fonti": 3,
-        "esempio": "Fed’s Goolsbee Says Data Center Inflation Is ‘Starting To Spread Out’ — Warns Rate-Hike Path Could Get Steeper"
+        "parole": "gold reserves",
+        "fonti": 4,
+        "esempio": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves"
       },
       {
-        "parole": "weekly loss",
+        "parole": "oracle earnings",
         "fonti": 3,
-        "esempio": "Tech’s Relief Rally Can’t Erase a Big Weekly Loss | Review & Preview Dec. 11"
+        "esempio": "Stock Market Today: Oracle Earnings Give Nasdaq a Lift"
+      },
+      {
+        "parole": "futures rise",
+        "fonti": 3,
+        "esempio": "U.S. Futures Rise Ahead of Inflation Data"
+      },
+      {
+        "parole": "rise oracle",
+        "fonti": 3,
+        "esempio": "U.S. stocks rise as Oracle gains, investors assess mixed PPI report"
+      },
+      {
+        "parole": "reality check",
+        "fonti": 3,
+        "esempio": "Expect a Market ‘Reality Check’ in 2027. Here Is How to Prepare."
       }
     ],
     "mercati_previsione_mosse": [
       {
         "mercato": "Polymarket",
         "domanda": "Iran full airspace closure by December 31?",
-        "prob": 0.655,
-        "var_giorno": 0.57
-      },
-      {
-        "mercato": "Polymarket",
-        "domanda": "Israel military action against Syria by December 31, 2026?",
-        "prob": 0.395,
-        "var_giorno": -0.285
+        "prob": 0.045,
+        "var_giorno": -0.61
       },
       {
         "mercato": "Polymarket",
         "domanda": "AI bubble burst in 2026?",
-        "prob": 0.489,
-        "var_giorno": -0.174
+        "prob": 0.736,
+        "var_giorno": 0.246
       },
       {
         "mercato": "Polymarket",
-        "domanda": "Russia x Ukraine ceasefire by December 31, 2027?",
-        "prob": 0.34,
-        "var_giorno": -0.165
+        "domanda": "Will Anthropic's valuation hit (LOW) $800B by December 31?",
+        "prob": 0.018,
+        "var_giorno": -0.204
       },
       {
         "mercato": "Polymarket",
-        "domanda": "Russia x Ukraine ceasefire by March 31, 2027?",
-        "prob": 0.115,
-        "var_giorno": -0.14
-      },
-      {
-        "mercato": "Polymarket",
-        "domanda": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "domanda": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
         "prob": 0.235,
-        "var_giorno": -0.08
+        "var_giorno": -0.155
+      },
+      {
+        "mercato": "Polymarket",
+        "domanda": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+        "prob": 0.075,
+        "var_giorno": -0.15
+      },
+      {
+        "mercato": "Polymarket",
+        "domanda": "Will OpenAI's IPO valuation be between $1.25T and $1.5T?",
+        "prob": 0.26,
+        "var_giorno": 0.087
       }
     ],
     "insider_gruppi": [
@@ -406,8 +445,8 @@
           "Batista Joesley Mendonca (consigliere)",
           "Batista Wesley Mendonca (consigliere)"
         ],
-        "rendimento_1m": 0.004,
-        "dal_massimo_12m": -0.267,
+        "rendimento_1m": 0.087,
+        "dal_massimo_12m": -0.225,
         "sopra_media200": false,
         "sp500": false
       },
@@ -421,23 +460,23 @@
           "Busch Richard (consigliere)",
           "Mateen Justin (consigliere)"
         ],
-        "rendimento_1m": -0.183,
-        "dal_massimo_12m": -0.857,
+        "rendimento_1m": -0.172,
+        "dal_massimo_12m": -0.861,
         "sopra_media200": false,
         "sp500": false
       },
       {
-        "ticker": "AUGO",
-        "emittente": "Aura Minerals Inc.",
+        "ticker": "LRN",
+        "emittente": "Stride, Inc.",
         "insider": 2,
-        "valore_totale": 3596030,
-        "ultima_operazione": "2026-12-07",
+        "valore_totale": 5252860,
+        "ultima_operazione": "2026-12-10",
         "chi": [
-          "Fenn Richmond Lee (consigliere)",
-          "Sousa Mauad Bruno (consigliere)"
+          "Haggart Dylan G. (consigliere)",
+          "Shepherd Brian A. (consigliere)"
         ],
-        "rendimento_1m": -0.125,
-        "dal_massimo_12m": -0.335,
+        "rendimento_1m": 0.084,
+        "dal_massimo_12m": -0.194,
         "sopra_media200": false,
         "sp500": false
       },
@@ -451,8 +490,8 @@
           "LUCIER GREGORY T (consigliere)",
           "MEHRA SANJEEV K (consigliere)"
         ],
-        "rendimento_1m": -0.147,
-        "dal_massimo_12m": -0.224,
+        "rendimento_1m": -0.162,
+        "dal_massimo_12m": -0.247,
         "sopra_media200": true,
         "sp500": false
       },
@@ -467,82 +506,88 @@
           "Goncalves Celso L Jr (consigliere, President and CFO)",
           "Koci Keith (EVP & President, CC Services)"
         ],
-        "rendimento_1m": -0.207,
-        "dal_massimo_12m": -0.309,
+        "rendimento_1m": -0.189,
+        "dal_massimo_12m": -0.32,
         "sopra_media200": false,
         "sp500": false
       },
       {
-        "ticker": "DEI",
-        "emittente": "Douglas Emmett Inc",
+        "ticker": "LOGC",
+        "emittente": "ContextLogic Holdings Inc.",
         "insider": 2,
-        "valore_totale": 1999470,
-        "ultima_operazione": "2026-12-08",
+        "valore_totale": 2287368,
+        "ultima_operazione": "2026-12-11",
         "chi": [
-          "Kaplan Jordan L (consigliere, Chairman and CEO)",
-          "Panzer Kenneth M (consigliere, President and COO)"
+          "LEVY PAUL S (consigliere)",
+          "Ward Mark Joseph (consigliere, President)"
         ],
-        "rendimento_1m": -0.043,
-        "dal_massimo_12m": -0.233,
-        "sopra_media200": false,
+        "rendimento_1m": 0.071,
+        "dal_massimo_12m": -0.044,
+        "sopra_media200": true,
         "sp500": false
       }
     ],
     "insider_nel_calo": [
       {
         "ticker": "ABTC",
-        "rendimento_1m": -0.183,
-        "dal_massimo_12m": -0.857,
-        "sopra_media200": false,
-        "sp500": false
-      },
-      {
-        "ticker": "AROW",
-        "rendimento_1m": -0.114,
-        "dal_massimo_12m": -0.182,
+        "rendimento_1m": -0.172,
+        "dal_massimo_12m": -0.861,
         "sopra_media200": false,
         "sp500": false
       },
       {
         "ticker": "ATLO",
-        "rendimento_1m": -0.14,
-        "dal_massimo_12m": -0.16,
-        "sopra_media200": false,
-        "sp500": false
-      },
-      {
-        "ticker": "AUGO",
-        "rendimento_1m": -0.125,
-        "dal_massimo_12m": -0.335,
+        "rendimento_1m": -0.15,
+        "dal_massimo_12m": -0.175,
         "sopra_media200": false,
         "sp500": false
       },
       {
         "ticker": "AVTR",
-        "rendimento_1m": -0.147,
-        "dal_massimo_12m": -0.224,
+        "rendimento_1m": -0.162,
+        "dal_massimo_12m": -0.247,
         "sopra_media200": true,
         "sp500": false
       },
       {
-        "ticker": "BG",
-        "rendimento_1m": -0.117,
-        "dal_massimo_12m": -0.322,
+        "ticker": "BKV",
+        "rendimento_1m": -0.414,
+        "dal_massimo_12m": -0.649,
         "sopra_media200": false,
-        "sp500": true
+        "sp500": false
+      },
+      {
+        "ticker": "BMNR",
+        "rendimento_1m": -0.36,
+        "dal_massimo_12m": -0.663,
+        "sopra_media200": false,
+        "sp500": false
+      },
+      {
+        "ticker": "BWFG",
+        "rendimento_1m": -0.14,
+        "dal_massimo_12m": -0.148,
+        "sopra_media200": true,
+        "sp500": false
       }
     ],
     "congresso_vertici": [],
-    "congresso_comunicazioni": 18,
+    "congresso_comunicazioni": 15,
     "presidente_nuove_comunicazioni": 0,
     "trends": {
-      "settimana": "2026-11-29",
-      "indice": 11.6,
-      "percentile_52_settimane": 37,
+      "settimana": "2026-12-06",
+      "indice": 13.8,
+      "percentile_52_settimane": 62,
       "sopra_90": false,
       "lettura": "indice di paura nella norma"
     },
     "ricerche_in_evidenza": [
+      {
+        "parola": "Nvidia stock",
+        "gruppo": "aziende 3",
+        "stato": "in partenza",
+        "ultime4_vs_3mesi": 3.03
+      },
       {
         "parola": "Costco stock",
         "gruppo": "aziende 2",
@@ -553,7 +598,7 @@
         "parola": "gold price",
         "gruppo": "temi 3",
         "stato": "in salita",
-        "ultime4_vs_3mesi": 1.35
+        "ultime4_vs_3mesi": 1.45
       },
       {
         "parola": "Microsoft stock",
@@ -562,16 +607,10 @@
         "ultime4_vs_3mesi": 1.23
       },
       {
-        "parola": "Nvidia stock",
-        "gruppo": "aziende 3",
-        "stato": "al picco",
-        "ultime4_vs_3mesi": 6.33
-      },
-      {
         "parola": "bitcoin",
         "gruppo": "temi 3",
         "stato": "al picco",
-        "ultime4_vs_3mesi": 1.42
+        "ultime4_vs_3mesi": 1.78
       },
       {
         "parola": "quantum computing",
@@ -582,35 +621,36 @@
     ],
     "posizioni_e_segnali": [
       {
-        "ticker": "SPY",
-        "origine": "posizione aperta",
-        "da_notare": [
-          "niente di nuovo"
-        ],
-        "mese": -0.072,
-        "sopra_media200": false,
-        "vol_implicita": 21.2
-      },
-      {
         "ticker": "VST",
         "origine": "posizione aperta",
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": -0.06,
+        "mese": -0.013,
         "sopra_media200": false,
-        "vol_implicita": 54.4
+        "vol_implicita": 47.9
       },
       {
         "ticker": "QQQ",
         "origine": "posizione aperta",
         "da_notare": [
-          "tema «IA: investimenti e data center» in calo",
-          "ricerca «Nvidia stock» al picco"
+          "tema «Bolla e crollo» in calo",
+          "ricerca «Nvidia stock» in partenza"
         ],
-        "mese": -0.072,
+        "mese": -0.065,
         "sopra_media200": false,
-        "vol_implicita": 29.3
+        "vol_implicita": 28.2
+      },
+      {
+        "ticker": "SPY",
+        "origine": "posizione aperta",
+        "da_notare": [
+          "tema «Bolla e crollo» in calo",
+          "tema «Fed e tassi» in calo"
+        ],
+        "mese": -0.073,
+        "sopra_media200": false,
+        "vol_implicita": 21.3
       },
       {
         "ticker": "GOOGL",
@@ -618,20 +658,20 @@
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": -0.083,
+        "mese": -0.094,
         "sopra_media200": false,
-        "vol_implicita": 40.8
+        "vol_implicita": 42.3
       },
       {
         "ticker": "NVDA",
         "origine": "posizione aperta",
         "da_notare": [
-          "ricerca «Nvidia stock» al picco",
+          "ricerca «Nvidia stock» in partenza",
           "operazioni del Congresso"
         ],
-        "mese": -0.265,
+        "mese": -0.245,
         "sopra_media200": false,
-        "vol_implicita": 62.6
+        "vol_implicita": 59.0
       },
       {
         "ticker": "AAOI",
@@ -639,49 +679,56 @@
         "da_notare": [
           "niente di nuovo"
         ],
-        "mese": -0.374,
+        "mese": -0.348,
         "sopra_media200": false,
-        "vol_implicita": 117.0
+        "vol_implicita": 122.9
       }
     ],
     "registro_casi": {
       "nuovi_oggi": [
-        "tema sulle grandi testate: Petrolio ed energia → XLE",
-        "insider in gruppo: PFLT → PFLT",
-        "insider nel calo: AROW → AROW",
-        "insider nel calo: BWFG → BWFG",
-        "insider nel calo: BY → BY",
-        "insider nel calo: MTDR → MTDR",
-        "insider nel calo: QCRH → QCRH",
-        "insider nel calo: SF → SF"
+        "tema sulle grandi testate: Dazi e commercio → XLI",
+        "tema sulle grandi testate: Dollaro e valute → UUP",
+        "tema sulle grandi testate: Biotech e farmaci → XBI",
+        "ricerca in partenza: Nvidia stock → NVDA",
+        "insider in gruppo: LRN → LRN",
+        "insider in gruppo: LOGC → LOGC",
+        "insider in gruppo: CECO → CECO",
+        "insider in gruppo: FRME → FRME",
+        "insider nel calo: COFS → COFS",
+        "insider nel calo: FISI → FISI",
+        "insider nel calo: FRME → FRME",
+        "insider nel calo: LKFN → LKFN",
+        "insider nel calo: MCB → MCB",
+        "insider nel calo: NWFL → NWFL",
+        "insider nel calo: ONEW → ONEW"
       ],
       "bilancio": [
         {
           "tipo": "insider nel calo",
-          "casi": 130,
-          "chiusi_20": 55,
-          "diff_20": -0.0424,
+          "casi": 137,
+          "chiusi_20": 60,
+          "diff_20": -0.0455,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "insider in gruppo",
-          "casi": 96,
-          "chiusi_20": 47,
-          "diff_20": -0.0374,
+          "casi": 100,
+          "chiusi_20": 53,
+          "diff_20": -0.041,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "tema sulle grandi testate",
-          "casi": 31,
-          "chiusi_20": 18,
-          "diff_20": -0.1161,
+          "casi": 34,
+          "chiusi_20": 19,
+          "diff_20": -0.1064,
           "giudizio": "in raccolta"
         },
         {
           "tipo": "tema nascente",
           "casi": 16,
-          "chiusi_20": 8,
-          "diff_20": -0.0437,
+          "chiusi_20": 11,
+          "diff_20": -0.0393,
           "giudizio": "in raccolta"
         },
         {
@@ -704,11 +751,17 @@
           "chiusi_20": 1,
           "diff_20": -0.0051,
           "giudizio": "in raccolta"
+        },
+        {
+          "tipo": "ricerca in partenza",
+          "casi": 1,
+          "chiusi_20": 0,
+          "diff_20": null,
+          "giudizio": "in raccolta"
         }
       ]
     },
     "fonti_non_raggiungibili": [
-      "Fed, comunicati",
       "Yahoo Finance",
       "r/wallstreetbets",
       "r/stocks",
@@ -716,20 +769,21 @@
       "r/options",
       "r/StockMarket",
       "r/Economics",
-      "GDELT (Biotech e farmaci)"
+      "GDELT (Dazi e commercio)",
+      "GDELT (Difesa e cybersicurezza)",
+      "GDELT"
     ]
   },
   "radar_movimenti": {
     "stato": "in prova, solo registro",
-    "data": "2026-12-14",
+    "data": "2026-12-15",
     "completo": true,
     "problemi": {
       "dati_non_validi": {
-        "volatilità di base negativa": 8,
-        "varianza dell'evento negativa": 3,
-        "bid/ask dello straddle mancanti": 1
+        "volatilità di base negativa": 7,
+        "varianza dell'evento negativa": 6
       },
-      "orario_ignoto": "18 titoli nella finestra senza orario (trattati come prima dell'apertura)"
+      "orario_ignoto": "19 titoli nella finestra senza orario (trattati come prima dell'apertura)"
     },
     "nota": "Solo informazione per l'agente: nessun ordine e nessuna regola nuova. Piano: strategia/piano-radar-movimenti.md",
     "soglie": {
@@ -746,8 +800,8 @@
     },
     "universo_del": "2026-12-10",
     "universo_fonti": "sp500: Wikipedia (riserva); n100: nasdaq.com; r2000: screener nasdaq.com, capitalizzazioni 1.001-3.000 (riserva approssimata)",
-    "liquidita_di_seduta": 0,
-    "forchetta_dalla_seduta": 0,
+    "liquidita_di_seduta": 33,
+    "forchetta_dalla_seduta": 30,
     "sp500_sopra_sma200": false,
     "traccia_breve": {
       "large": [],
@@ -759,40 +813,39 @@
         "universo": 518,
         "con_metriche": 518,
         "rating_ok": 517,
-        "utili_prossimi_60_giorni": 298,
-        "in_finestra": 13,
-        "cancello_ok": 4,
-        "validi": 4,
+        "utili_prossimi_60_giorni": 306,
+        "in_finestra": 11,
+        "cancello_ok": 6,
+        "validi": 6,
         "economici": 0,
-        "cari": 0,
+        "cari": 2,
         "dato_non_valido": 1,
         "storico_insufficiente": 0,
-        "senza_data_utili": 220,
+        "senza_data_utili": 212,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 4,
-          "liquidità: open interest": 4,
-          "dato non valido: bid/ask dello straddle mancanti": 1
+          "liquidità: forchetta": 3,
+          "dato non valido: volatilità di base negativa": 1,
+          "liquidità: open interest": 1
         }
       },
       "small/mid": {
         "universo": 2000,
         "con_metriche": 2000,
         "rating_ok": 1681,
-        "utili_prossimi_60_giorni": 528,
-        "in_finestra": 41,
-        "cancello_ok": 0,
-        "validi": 0,
+        "utili_prossimi_60_giorni": 557,
+        "in_finestra": 40,
+        "cancello_ok": 1,
+        "validi": 1,
         "economici": 0,
-        "cari": 0,
-        "dato_non_valido": 11,
+        "cari": 1,
+        "dato_non_valido": 12,
         "storico_insufficiente": 0,
-        "senza_data_utili": 1472,
+        "senza_data_utili": 1443,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 22,
-          "dato non valido: volatilità di base negativa": 8,
-          "liquidità: liquidity rating": 7,
-          "dato non valido: varianza dell'evento negativa": 3,
-          "liquidità: open interest": 1
+          "liquidità: forchetta": 19,
+          "liquidità: liquidity rating": 8,
+          "dato non valido: varianza dell'evento negativa": 6,
+          "dato non valido: volatilità di base negativa": 6
         }
       }
     },
@@ -800,20 +853,20 @@
       {
         "segmento": "large",
         "fascia": "1-3",
-        "validi": 3,
+        "validi": 5,
         "economici": 0,
-        "cari": 0,
-        "mediana_rapporto": 0.984,
-        "mediana_implicito_su_straddle": 0.911
+        "cari": 1,
+        "mediana_rapporto": 0.927,
+        "mediana_implicito_su_straddle": 0.86
       },
       {
         "segmento": "large",
         "fascia": "4-7",
         "validi": 1,
         "economici": 0,
-        "cari": 0,
-        "mediana_rapporto": 1.109,
-        "mediana_implicito_su_straddle": 0.614
+        "cari": 1,
+        "mediana_rapporto": 1.269,
+        "mediana_implicito_su_straddle": 0.633
       },
       {
         "segmento": "large",
@@ -845,19 +898,15 @@
       {
         "segmento": "small/mid",
         "fascia": "8-15",
-        "validi": 0,
+        "validi": 1,
         "economici": 0,
-        "cari": 0,
-        "mediana_rapporto": null,
-        "mediana_implicito_su_straddle": null
+        "cari": 1,
+        "mediana_rapporto": 1.366,
+        "mediana_implicito_su_straddle": 0.341
       }
     ],
-    "fotografie": 54,
-    "registro_eventi": {
-      "righe": 2638,
-      "misurati": 1979,
-      "misurati_stasera": 33
-    },
+    "fotografie": 51,
+    "registro_eventi": "non aggiornato: prima della chiusura, giorno senza seduta o taratura",
     "verdetto_per_fascia": [
       {
         "segmento": "large",
@@ -926,18 +975,18 @@
         "differenza_punti": 10.9
       }
     ],
-    "secondi": 17.2,
+    "secondi": 12.9,
     "tappe_secondi": {
-      "universo": 0.3,
-      "metriche": 6.9,
-      "dolthub": 10.6,
-      "implicito": 10.6,
-      "catene": 12.2,
-      "cancello": 12.3,
-      "prezzi": 15.3,
-      "storico": 15.3,
-      "semaforo_b": 15.3,
-      "registri": 17.1
+      "universo": 0.2,
+      "metriche": 5.4,
+      "dolthub": 8.7,
+      "implicito": 8.7,
+      "catene": 9.7,
+      "cancello": 9.9,
+      "prezzi": 12.9,
+      "storico": 12.9,
+      "semaforo_b": 12.9,
+      "registri": 12.9
     }
   }
 }

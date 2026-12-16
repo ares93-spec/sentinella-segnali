@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-16 10:29",
+  "generato": "2026-12-16 10:50",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -777,8 +777,9 @@
         "storico_insufficiente": 0,
         "senza_data_utili": 187,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 3,
-          "dato non valido: bid/ask dello straddle mancanti": 1
+          "liquidità: forchetta": 2,
+          "dato non valido: bid/ask dello straddle mancanti": 1,
+          "liquidità: open interest": 1
         }
       },
       "small/mid": {
@@ -928,18 +929,18 @@
         "differenza_punti": 10.9
       }
     ],
-    "secondi": 9.3,
+    "secondi": 11.5,
     "tappe_secondi": {
-      "universo": 0.2,
-      "metriche": 4.5,
-      "dolthub": 5.6,
-      "implicito": 5.6,
-      "catene": 6.6,
-      "cancello": 6.8,
-      "prezzi": 9.2,
-      "storico": 9.2,
-      "semaforo_b": 9.2,
-      "registri": 9.3
+      "universo": 0.3,
+      "metriche": 5.9,
+      "dolthub": 6.7,
+      "implicito": 6.7,
+      "catene": 7.9,
+      "cancello": 8.1,
+      "prezzi": 11.4,
+      "storico": 11.4,
+      "semaforo_b": 11.5,
+      "registri": 11.5
     }
   }
 }

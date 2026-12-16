@@ -1,14 +1,14 @@
 {
-  "generato": "2026-12-16 10:50",
+  "generato": "2026-12-16 22:58",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
       "cot_sp": {
-        "data_rapporto": "2026-12-08",
-        "indice": 30.0,
+        "data_rapporto": "2026-12-14",
+        "indice": 6.4,
         "sopra_soglia": false
       },
-      "dati_al": "2026-12-14",
+      "dati_al": "2026-12-16",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
@@ -16,9 +16,9 @@
           "strike": 670.0,
           "scadenza": "2027-02-19",
           "pagato": 29.17,
-          "valore_medio": 12.41,
-          "risultato_pct": -57.5,
-          "giorni_alla_scadenza": 67,
+          "valore_medio": 16.01,
+          "risultato_pct": -45.1,
+          "giorni_alla_scadenza": 65,
           "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
         },
         {
@@ -26,9 +26,9 @@
           "strike": 710.0,
           "scadenza": "2027-02-19",
           "pagato": 27.75,
-          "valore_medio": 3.49,
-          "risultato_pct": -87.4,
-          "giorni_alla_scadenza": 67,
+          "valore_medio": 5.03,
+          "risultato_pct": -81.9,
+          "giorni_alla_scadenza": 65,
           "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
         }
       ],
@@ -36,100 +36,100 @@
       "segnali": [],
       "vicini_al_segnale": [
         {
-          "etf": "XLP",
-          "nome": "Consumi di base",
-          "prezzo": 89.05,
-          "massimo_55s": 92.68,
-          "distanza_dal_massimo": -3.9,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": -2.2,
-          "rialzo_6m": 5.6,
-          "sopra_media50": false,
-          "ok_massimo": false,
-          "ok_mercato": false,
-          "ultimo_segnale": "2026-10-16T00:00:00.000",
-          "sedute_dal_segnale": 40,
-          "segnale_oggi": false
-        },
-        {
           "etf": "IBB",
           "nome": "Biotech grandi",
-          "prezzo": 217.43,
-          "massimo_55s": 228.32,
-          "distanza_dal_massimo": -4.8,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": 1.9,
-          "rialzo_6m": 26.3,
+          "prezzo": 217.78,
+          "massimo_55s": 228.17,
+          "distanza_dal_massimo": -4.6,
+          "sedute_dall_ultimo_massimo": 8,
+          "rialzo_1m": 4.8,
+          "rialzo_6m": 25.7,
           "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 27,
+          "sedute_dal_segnale": 29,
           "segnale_oggi": false
         },
         {
           "etf": "XBI",
           "nome": "Biotech piccole",
-          "prezzo": 155.89,
+          "prezzo": 156.5,
           "massimo_55s": 164.62,
-          "distanza_dal_massimo": -5.3,
-          "sedute_dall_ultimo_massimo": 6,
-          "rialzo_1m": 3.1,
-          "rialzo_6m": 14.4,
+          "distanza_dal_massimo": -4.9,
+          "sedute_dall_ultimo_massimo": 8,
+          "rialzo_1m": 7.3,
+          "rialzo_6m": 12.4,
           "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-12-02T00:00:00.000",
-          "sedute_dal_segnale": 8,
+          "sedute_dal_segnale": 10,
           "segnale_oggi": false
         },
         {
-          "etf": "XLY",
-          "nome": "Consumi discrezionali",
-          "prezzo": 115.43,
-          "massimo_55s": 122.33,
-          "distanza_dal_massimo": -5.6,
-          "sedute_dall_ultimo_massimo": 27,
-          "rialzo_1m": -4.2,
-          "rialzo_6m": -2.2,
+          "etf": "XLP",
+          "nome": "Consumi di base",
+          "prezzo": 87.72,
+          "massimo_55s": 92.68,
+          "distanza_dal_massimo": -5.4,
+          "sedute_dall_ultimo_massimo": 8,
+          "rialzo_1m": -5.3,
+          "rialzo_6m": 6.2,
           "sopra_media50": false,
           "ok_massimo": false,
           "ok_mercato": false,
-          "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 27,
+          "ultimo_segnale": "2026-10-16T00:00:00.000",
+          "sedute_dal_segnale": 42,
           "segnale_oggi": false
         },
         {
           "etf": "XLU",
           "nome": "Utility",
-          "prezzo": 42.15,
+          "prezzo": 41.96,
           "massimo_55s": 44.65,
-          "distanza_dal_massimo": -5.6,
-          "sedute_dall_ultimo_massimo": 7,
-          "rialzo_1m": -3.8,
-          "rialzo_6m": -4.5,
+          "distanza_dal_massimo": -6.0,
+          "sedute_dall_ultimo_massimo": 9,
+          "rialzo_1m": -4.9,
+          "rialzo_6m": -4.3,
           "sopra_media50": false,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-09T00:00:00.000",
-          "sedute_dal_segnale": 24,
+          "sedute_dal_segnale": 26,
+          "segnale_oggi": false
+        },
+        {
+          "etf": "MDY",
+          "nome": "Mid cap USA",
+          "prezzo": 636.5,
+          "massimo_55s": 681.63,
+          "distanza_dal_massimo": -6.6,
+          "sedute_dall_ultimo_massimo": 86,
+          "rialzo_1m": -4.0,
+          "rialzo_6m": -6.7,
+          "sopra_media50": false,
+          "ok_massimo": false,
+          "ok_mercato": false,
+          "ultimo_segnale": "2026-08-04T00:00:00.000",
+          "sedute_dal_segnale": 94,
           "segnale_oggi": false
         }
       ]
     },
     "rimbalzo": {
-      "dati_al": "2026-12-14",
+      "dati_al": "2026-12-16",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
           "etf": "SPY",
           "spread": "740/760",
           "scadenza": "2026-12-31",
-          "prezzo": 697.43,
+          "prezzo": 696.15,
           "pagato": 10.13,
-          "valore": 0.17,
+          "valore": 0.23,
           "risultato_pct": -98,
-          "giorni": 17,
+          "giorni": 15,
           "azione": "tieni fino alla scadenza"
         }
       ],
@@ -137,80 +137,80 @@
       "segnali": [],
       "vicini_al_segnale": [
         {
-          "etf": "XLF",
-          "nome": "Finanziari",
-          "prezzo": 53.66,
-          "rsi2": 0.8,
-          "sedute_in_calo": 4,
-          "var_3gg": -4.5,
-          "dist_media200": -0.8,
-          "sopra_media200": false,
-          "segnale": false,
-          "motivo": "RSI 2 a 1, 4 sedute in calo"
-        },
-        {
-          "etf": "XLE",
-          "nome": "Energia",
-          "prezzo": 58.28,
-          "rsi2": 1.6,
-          "sedute_in_calo": 3,
-          "var_3gg": -7.2,
-          "dist_media200": -2.6,
-          "sopra_media200": false,
-          "segnale": false,
-          "motivo": "RSI 2 a 2, 3 sedute in calo"
-        },
-        {
           "etf": "XLP",
           "nome": "Consumi di base",
-          "prezzo": 89.05,
-          "rsi2": 1.9,
-          "sedute_in_calo": 6,
-          "var_3gg": -2.6,
-          "dist_media200": 5.3,
+          "prezzo": 87.72,
+          "rsi2": 0.5,
+          "sedute_in_calo": 8,
+          "var_3gg": -1.7,
+          "dist_media200": 3.7,
           "sopra_media200": true,
           "segnale": false,
-          "motivo": "RSI 2 a 2, 6 sedute in calo"
+          "motivo": "RSI 2 a 0, 8 sedute in calo"
         },
         {
           "etf": "EFA",
           "nome": "Paesi sviluppati ex USA",
-          "prezzo": 97.53,
-          "rsi2": 2.2,
-          "sedute_in_calo": 3,
-          "var_3gg": -4.2,
-          "dist_media200": -4.9,
+          "prezzo": 95.67,
+          "rsi2": 0.9,
+          "sedute_in_calo": 5,
+          "var_3gg": -2.2,
+          "dist_media200": -6.1,
           "sopra_media200": false,
           "segnale": false,
-          "motivo": "RSI 2 a 2, 3 sedute in calo"
+          "motivo": "RSI 2 a 1, 5 sedute in calo"
+        },
+        {
+          "etf": "XLY",
+          "nome": "Consumi discrezionali",
+          "prezzo": 113.33,
+          "rsi2": 9.9,
+          "sedute_in_calo": 2,
+          "var_3gg": -1.7,
+          "dist_media200": -1.6,
+          "sopra_media200": false,
+          "segnale": false,
+          "motivo": "RSI 2 a 10"
+        },
+        {
+          "etf": "XLE",
+          "nome": "Energia",
+          "prezzo": 57.19,
+          "rsi2": 16.2,
+          "sedute_in_calo": 0,
+          "var_3gg": -2.8,
+          "dist_media200": -4.4,
+          "sopra_media200": false,
+          "segnale": false,
+          "motivo": ""
         },
         {
           "etf": "XLV",
           "nome": "Salute",
-          "prezzo": 178.4,
-          "rsi2": 2.4,
-          "sedute_in_calo": 6,
-          "var_3gg": -2.9,
-          "dist_media200": 10.1,
+          "prezzo": 176.34,
+          "rsi2": 20.1,
+          "sedute_in_calo": 0,
+          "var_3gg": -1.7,
+          "dist_media200": 8.7,
           "sopra_media200": true,
           "segnale": false,
-          "motivo": "RSI 2 a 2, 6 sedute in calo"
+          "motivo": ""
         }
       ]
     }
   },
   "correzioni": {
-    "dati_al": "2026-12-14",
+    "dati_al": "2026-12-16",
     "semaforo": "R2",
     "significato": "giallo: sotto la media a 200, lavoro stabile. Put spread fermi, si prepara l'acquisto (L1, L2)",
-    "spx": 6984.58,
-    "media200": 7374.58,
-    "distanza_media200_pct": -5.3,
+    "spx": 6974.08,
+    "media200": 7375.43,
+    "distanza_media200_pct": -5.4,
     "media200_in_calo": false,
-    "media50": 7494.91,
-    "calo_dal_massimo_52s_pct": -10.7,
-    "sedute_dal_massimo": 48,
-    "vix": 24.61,
+    "media50": 7460.41,
+    "calo_dal_massimo_52s_pct": -10.8,
+    "sedute_dal_massimo": 50,
+    "vix": 23.77,
     "vix_max_60_sedute": 35.89,
     "vix_sopra_40_nelle_ultime_120": false,
     "disoccupazione": {
@@ -220,22 +220,39 @@
       "scarto_dalla_media_12_mesi": -0.13,
       "in_salita": false
     },
-    "segnali_attivi": [],
-    "avvisi": [
-      "S&P oltre il 10% sotto il massimo a 52 settimane (48 sedute dal massimo)"
+    "segnali_attivi": [
+      {
+        "regola": "L1",
+        "nome": "Paura che rientra",
+        "tipo": "operativa",
+        "struttura": "call spread XSP 90 gg: compri delta 55, vendi delta 45",
+        "uscita": "+100% del costo oppure dopo 63 sedute",
+        "taglia": "un contratto XSP, circa il 3% del conto (900 $ su 30.000 $); una posizione per regola, tre al massimo",
+        "proposta": {
+          "sottostante": "XSP",
+          "scadenza_giorni": 90,
+          "compri": "call 695",
+          "vendi": "call 712",
+          "costo_indicativo_usd": 985,
+          "quota_del_conto_pct": 3.3,
+          "nota": "strike e costo dal modello sul VIX: verificare la catena su tastytrade",
+          "delta": "0.55/0.45"
+        }
+      }
     ],
+    "avvisi": [],
     "ampiezza": "non ancora calcolata (regola in prova da aggiungere)",
     "regole": "Operative: L1, L2, L3. In prova, solo registro: S2 (correzioni/registro.csv). un contratto XSP, circa il 3% del conto (900 $ su 30.000 $); una posizione per regola, tre al massimo",
     "report": "https://claude.ai/artifact/1zifTFsi8fAVzHz2gLhxZA"
   },
   "fine_mese": {
-    "dati_al": "2026-12-14",
-    "spy": 697.43,
-    "sedute_alla_fine_del_mese": 12,
+    "dati_al": "2026-12-16",
+    "spy": 696.15,
+    "sedute_alla_fine_del_mese": 10,
     "ultima_seduta": "2026-12-31",
     "azioni_da_comprare": 0,
     "stop_indicativo": null,
-    "spy_meno_tlt_da_inizio_mese_pct": -6.26,
+    "spy_meno_tlt_da_inizio_mese_pct": -5.58,
     "soglia_pct": -3.04,
     "giorno_del_segnale": false,
     "segnale_attivo": false,
@@ -733,9 +750,8 @@
     "completo": true,
     "problemi": {
       "dati_non_validi": {
-        "volatilità di base negativa": 6,
-        "varianza dell'evento negativa": 5,
-        "bid/ask dello straddle mancanti": 1
+        "varianza dell'evento negativa": 6,
+        "volatilità di base negativa": 5
       },
       "orario_ignoto": "17 titoli nella finestra senza orario (trattati come prima dell'apertura)"
     },
@@ -771,15 +787,14 @@
         "in_finestra": 6,
         "cancello_ok": 2,
         "validi": 2,
-        "economici": 2,
+        "economici": 0,
         "cari": 0,
         "dato_non_valido": 1,
         "storico_insufficiente": 0,
         "senza_data_utili": 187,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 2,
-          "dato non valido: bid/ask dello straddle mancanti": 1,
-          "liquidità: open interest": 1
+          "liquidità: forchetta": 3,
+          "dato non valido: varianza dell'evento negativa": 1
         }
       },
       "small/mid": {
@@ -792,14 +807,15 @@
         "validi": 0,
         "economici": 0,
         "cari": 0,
-        "dato_non_valido": 11,
+        "dato_non_valido": 10,
         "storico_insufficiente": 0,
         "senza_data_utili": 1405,
         "esclusi_per_motivo": {
           "liquidità: forchetta": 16,
           "liquidità: liquidity rating": 8,
-          "dato non valido: volatilità di base negativa": 6,
-          "dato non valido: varianza dell'evento negativa": 5
+          "dato non valido: varianza dell'evento negativa": 5,
+          "dato non valido: volatilità di base negativa": 5,
+          "liquidità: open interest": 1
         }
       }
     },
@@ -808,10 +824,10 @@
         "segmento": "large",
         "fascia": "1-3",
         "validi": 2,
-        "economici": 2,
+        "economici": 0,
         "cari": 0,
-        "mediana_rapporto": 0.744,
-        "mediana_implicito_su_straddle": 0.703
+        "mediana_rapporto": 0.895,
+        "mediana_implicito_su_straddle": 1.001
       },
       {
         "segmento": "large",
@@ -860,18 +876,22 @@
       }
     ],
     "fotografie": 41,
-    "registro_eventi": "non aggiornato: prima della chiusura, giorno senza seduta o taratura",
+    "registro_eventi": {
+      "righe": 2641,
+      "misurati": 1987,
+      "misurati_stasera": 31
+    },
     "verdetto_per_fascia": [
       {
         "segmento": "large",
         "stagione": "2026-T4",
         "fascia": "1-3",
-        "eventi": 234,
-        "quota_oltre_tutti": 0.368,
-        "mediana_realizzato_su_implicito": 0.762,
+        "eventi": 235,
+        "quota_oltre_tutti": 0.37,
+        "mediana_realizzato_su_implicito": 0.765,
         "economici": 42,
         "quota_oltre_economici": 0.405,
-        "differenza_punti": 3.7
+        "differenza_punti": 3.5
       },
       {
         "segmento": "small/mid",
@@ -910,12 +930,12 @@
         "segmento": "large",
         "stagione": "2026-T4",
         "fascia": "8-15",
-        "eventi": 182,
-        "quota_oltre_tutti": 0.39,
-        "mediana_realizzato_su_implicito": 0.806,
+        "eventi": 183,
+        "quota_oltre_tutti": 0.393,
+        "mediana_realizzato_su_implicito": 0.813,
         "economici": 42,
         "quota_oltre_economici": 0.452,
-        "differenza_punti": 6.2
+        "differenza_punti": 5.9
       },
       {
         "segmento": "small/mid",
@@ -929,18 +949,18 @@
         "differenza_punti": 10.9
       }
     ],
-    "secondi": 11.5,
+    "secondi": 12.4,
     "tappe_secondi": {
       "universo": 0.3,
-      "metriche": 5.9,
-      "dolthub": 6.7,
-      "implicito": 6.7,
-      "catene": 7.9,
-      "cancello": 8.1,
-      "prezzi": 11.4,
-      "storico": 11.4,
-      "semaforo_b": 11.5,
-      "registri": 11.5
+      "metriche": 6.4,
+      "dolthub": 7.4,
+      "implicito": 7.5,
+      "catene": 8.8,
+      "cancello": 9.0,
+      "prezzi": 11.6,
+      "storico": 11.6,
+      "semaforo_b": 11.7,
+      "registri": 12.4
     }
   }
 }

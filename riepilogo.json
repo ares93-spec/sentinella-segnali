@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-19 01:25",
+  "generato": "2026-12-22 03:39",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -8,7 +8,7 @@
         "indice": 16.0,
         "sopra_soglia": false
       },
-      "dati_al": "2026-12-18",
+      "dati_al": "2026-12-21",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
@@ -16,120 +16,120 @@
           "strike": 670.0,
           "scadenza": "2027-02-19",
           "pagato": 29.17,
-          "valore_medio": 31.45,
-          "risultato_pct": 7.8,
-          "giorni_alla_scadenza": 63,
-          "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
+          "valore_medio": 30.61,
+          "risultato_pct": 4.9,
+          "giorni_alla_scadenza": 60,
+          "azione": "tieni"
         },
         {
           "etf": "QQQ",
           "strike": 710.0,
           "scadenza": "2027-02-19",
           "pagato": 27.75,
-          "valore_medio": 11.09,
-          "risultato_pct": -60.1,
-          "giorni_alla_scadenza": 63,
-          "azione": "ESCI: ETF chiuso sotto la media a 50 giorni"
+          "valore_medio": 9.94,
+          "risultato_pct": -64.2,
+          "giorni_alla_scadenza": 60,
+          "azione": "tieni"
         }
       ],
-      "posti_liberi": 3,
+      "posti_liberi": 1,
       "segnali": [],
       "vicini_al_segnale": [
         {
-          "etf": "IBB",
-          "nome": "Biotech grandi",
-          "prezzo": 220.73,
-          "massimo_55s": 228.17,
-          "distanza_dal_massimo": -3.3,
-          "sedute_dall_ultimo_massimo": 10,
-          "rialzo_1m": 7.5,
-          "rialzo_6m": 24.8,
-          "sopra_media50": true,
-          "ok_massimo": false,
-          "ok_mercato": false,
-          "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 31,
-          "segnale_oggi": false
-        },
-        {
           "etf": "XLI",
           "nome": "Industriali",
-          "prezzo": 165.98,
-          "massimo_55s": 172.3,
-          "distanza_dal_massimo": -3.7,
-          "sedute_dall_ultimo_massimo": 11,
-          "rialzo_1m": 0.8,
-          "rialzo_6m": -8.5,
-          "sopra_media50": false,
+          "prezzo": 166.75,
+          "massimo_55s": 171.73,
+          "distanza_dal_massimo": -2.9,
+          "sedute_dall_ultimo_massimo": 12,
+          "rialzo_1m": 3.7,
+          "rialzo_6m": -5.8,
+          "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-12-03T00:00:00.000",
-          "sedute_dal_segnale": 11,
+          "sedute_dal_segnale": 12,
           "segnale_oggi": false
         },
         {
-          "etf": "XLP",
-          "nome": "Consumi di base",
-          "prezzo": 89.14,
-          "massimo_55s": 92.68,
-          "distanza_dal_massimo": -3.8,
-          "sedute_dall_ultimo_massimo": 10,
-          "rialzo_1m": -2.2,
-          "rialzo_6m": 9.2,
-          "sopra_media50": false,
-          "ok_massimo": false,
-          "ok_mercato": false,
-          "ultimo_segnale": "2026-10-16T00:00:00.000",
-          "sedute_dal_segnale": 44,
-          "segnale_oggi": false
-        },
-        {
-          "etf": "XLY",
-          "nome": "Consumi discrezionali",
-          "prezzo": 117.67,
-          "massimo_55s": 122.33,
-          "distanza_dal_massimo": -3.8,
-          "sedute_dall_ultimo_massimo": 31,
-          "rialzo_1m": -1.3,
-          "rialzo_6m": 2.6,
+          "etf": "IBB",
+          "nome": "Biotech grandi",
+          "prezzo": 220.98,
+          "massimo_55s": 228.17,
+          "distanza_dal_massimo": -3.2,
+          "sedute_dall_ultimo_massimo": 11,
+          "rialzo_1m": 8.5,
+          "rialzo_6m": 24.2,
           "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-04T00:00:00.000",
-          "sedute_dal_segnale": 31,
+          "sedute_dal_segnale": 32,
           "segnale_oggi": false
         },
         {
           "etf": "XLU",
           "nome": "Utility",
-          "prezzo": 42.97,
-          "massimo_55s": 44.65,
-          "distanza_dal_massimo": -3.8,
-          "sedute_dall_ultimo_massimo": 11,
-          "rialzo_1m": -1.3,
-          "rialzo_6m": -3.2,
-          "sopra_media50": false,
+          "prezzo": 42.84,
+          "massimo_55s": 44.29,
+          "distanza_dal_massimo": -3.3,
+          "sedute_dall_ultimo_massimo": 12,
+          "rialzo_1m": 0.4,
+          "rialzo_6m": -3.5,
+          "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": false,
           "ultimo_segnale": "2026-11-09T00:00:00.000",
-          "sedute_dal_segnale": 28,
+          "sedute_dal_segnale": 29,
+          "segnale_oggi": false
+        },
+        {
+          "etf": "XLY",
+          "nome": "Consumi discrezionali",
+          "prezzo": 117.54,
+          "massimo_55s": 122.05,
+          "distanza_dal_massimo": -3.7,
+          "sedute_dall_ultimo_massimo": 32,
+          "rialzo_1m": 1.7,
+          "rialzo_6m": 3.8,
+          "sopra_media50": true,
+          "ok_massimo": false,
+          "ok_mercato": false,
+          "ultimo_segnale": "2026-11-04T00:00:00.000",
+          "sedute_dal_segnale": 32,
+          "segnale_oggi": false
+        },
+        {
+          "etf": "XBI",
+          "nome": "Biotech piccole",
+          "prezzo": 158.12,
+          "massimo_55s": 164.62,
+          "distanza_dal_massimo": -3.9,
+          "sedute_dall_ultimo_massimo": 11,
+          "rialzo_1m": 9.7,
+          "rialzo_6m": 7.5,
+          "sopra_media50": true,
+          "ok_massimo": false,
+          "ok_mercato": false,
+          "ultimo_segnale": "2026-12-02T00:00:00.000",
+          "sedute_dal_segnale": 13,
           "segnale_oggi": false
         }
       ]
     },
     "rimbalzo": {
-      "dati_al": "2026-12-18",
+      "dati_al": "2026-12-21",
       "filtro_mercato_ok": false,
       "posizioni_aperte": [
         {
           "etf": "SPY",
           "spread": "740/760",
           "scadenza": "2026-12-31",
-          "prezzo": 727.39,
+          "prezzo": 731.48,
           "pagato": 10.13,
-          "valore": 2.13,
-          "risultato_pct": -79,
-          "giorni": 13,
+          "valore": 2.67,
+          "risultato_pct": -74,
+          "giorni": 10,
           "azione": "tieni fino alla scadenza"
         }
       ],
@@ -137,61 +137,61 @@
       "segnali": [],
       "vicini_al_segnale": [
         {
-          "etf": "XBI",
-          "nome": "Biotech piccole",
-          "prezzo": 158.43,
-          "rsi2": 51.0,
+          "etf": "XLP",
+          "nome": "Consumi di base",
+          "prezzo": 87.26,
+          "rsi2": 36.1,
           "sedute_in_calo": 1,
-          "var_3gg": 2.2,
-          "dist_media200": 8.1,
+          "var_3gg": 0.5,
+          "dist_media200": 4.1,
           "sopra_media200": true,
           "segnale": false,
           "motivo": ""
         },
         {
-          "etf": "EEM",
-          "nome": "Emergenti",
-          "prezzo": 57.05,
-          "rsi2": 62.3,
-          "sedute_in_calo": 1,
-          "var_3gg": 4.1,
-          "dist_media200": -8.9,
-          "sopra_media200": false,
+          "etf": "XBI",
+          "nome": "Biotech piccole",
+          "prezzo": 158.12,
+          "rsi2": 45.0,
+          "sedute_in_calo": 2,
+          "var_3gg": 1.0,
+          "dist_media200": 7.8,
+          "sopra_media200": true,
           "segnale": false,
           "motivo": ""
         },
         {
           "etf": "IBB",
           "nome": "Biotech grandi",
-          "prezzo": 220.73,
-          "rsi2": 63.9,
-          "sedute_in_calo": 1,
-          "var_3gg": 2.7,
+          "prezzo": 220.98,
+          "rsi2": 67.7,
+          "sedute_in_calo": 0,
+          "var_3gg": 1.5,
           "dist_media200": 15.0,
           "sopra_media200": true,
           "segnale": false,
           "motivo": ""
         },
         {
-          "etf": "XLV",
-          "nome": "Salute",
-          "prezzo": 178.04,
-          "rsi2": 70.1,
-          "sedute_in_calo": 0,
-          "var_3gg": 1.2,
-          "dist_media200": 9.6,
-          "sopra_media200": true,
+          "etf": "SMH",
+          "nome": "Semiconduttori",
+          "prezzo": 465.93,
+          "rsi2": 75.2,
+          "sedute_in_calo": 1,
+          "var_3gg": 8.1,
+          "dist_media200": -11.6,
+          "sopra_media200": false,
           "segnale": false,
           "motivo": ""
         },
         {
-          "etf": "EFA",
-          "nome": "Paesi sviluppati ex USA",
-          "prezzo": 97.66,
-          "rsi2": 80.2,
+          "etf": "EEM",
+          "nome": "Emergenti",
+          "prezzo": 57.54,
+          "rsi2": 75.6,
           "sedute_in_calo": 0,
-          "var_3gg": 1.9,
-          "dist_media200": -4.1,
+          "var_3gg": 3.0,
+          "dist_media200": -8.2,
           "sopra_media200": false,
           "segnale": false,
           "motivo": ""
@@ -200,17 +200,17 @@
     }
   },
   "correzioni": {
-    "dati_al": "2026-12-18",
+    "dati_al": "2026-12-21",
     "semaforo": "R2",
     "significato": "giallo: sotto la media a 200, lavoro stabile. Put spread fermi, si prepara l'acquisto (L1, L2)",
-    "spx": 7301.33,
-    "media200": 7379.41,
-    "distanza_media200_pct": -1.1,
+    "spx": 7349.16,
+    "media200": 7382.46,
+    "distanza_media200_pct": -0.5,
     "media200_in_calo": false,
-    "media50": 7439.02,
-    "calo_dal_massimo_52s_pct": -6.6,
-    "sedute_dal_massimo": 52,
-    "vix": 17.39,
+    "media50": 7429.77,
+    "calo_dal_massimo_52s_pct": -6.0,
+    "sedute_dal_massimo": 53,
+    "vix": 17.0,
     "vix_max_60_sedute": 35.89,
     "vix_sopra_40_nelle_ultime_120": false,
     "disoccupazione": {
@@ -227,13 +227,13 @@
     "report": "https://claude.ai/artifact/1zifTFsi8fAVzHz2gLhxZA"
   },
   "fine_mese": {
-    "dati_al": "2026-12-18",
-    "spy": 727.39,
-    "sedute_alla_fine_del_mese": 8,
+    "dati_al": "2026-12-21",
+    "spy": 731.48,
+    "sedute_alla_fine_del_mese": 7,
     "ultima_seduta": "2026-12-31",
     "azioni_da_comprare": 0,
     "stop_indicativo": null,
-    "spy_meno_tlt_da_inizio_mese_pct": 0.29,
+    "spy_meno_tlt_da_inizio_mese_pct": 1.21,
     "soglia_pct": -3.04,
     "giorno_del_segnale": false,
     "segnale_attivo": false,
@@ -241,24 +241,26 @@
     "regola": "Con 5 sedute alla fine del mese, se SPY meno TLT da inizio mese è sotto il 20% più basso dei mesi passati: compra azioni SPY per circa 3000 $ all'apertura della seduta dopo, stop GTC a -5% dal prezzo pagato, vendi alla chiusura dell'ultima seduta del mese."
   },
   "narrativa": {
-    "generato": "2026-12-19 00:10",
-    "giornata": "2026-12-18",
+    "generato": "2026-12-22 02:55",
+    "giornata": "2026-12-21",
     "come_leggere": "Contesto sulle narrative di mercato, non un segnale operativo. Riportare prima cosa riguarda le posizioni aperte e i segnali degli scanner (posizioni_e_segnali), poi la sintesi e i temi in amplificazione. Il registro dei casi è in raccolta: non trarne conclusioni prima del giudizio. Resoconto completo: segnali/narrativa.md nel repository sentinella-posizioni.",
     "sintesi": [
       "NVDA (posizione aperta): ricerca «Nvidia stock» in partenza; operazioni del Congresso",
       "QQQ (posizione aperta): tema «Bolla e crollo» in calo; ricerca «Nvidia stock» in partenza",
-      "SPY (posizione aperta): tema «Bolla e crollo» in calo; tema «Recessione e lavoro» nascente",
+      "SPY (posizione aperta): tema «Bolla e crollo» in calo; tema «Fed e tassi» in calo",
       "GOOGL (posizione aperta): operazioni del Congresso",
-      "Recessione e lavoro: nascente (origine o social, non ancora sulle testate) (13 titoli, 1.72× il solito, 3 fonti)",
-      "Parole nuove in più fonti: «consumer sentiment» (4), «holiday season» (3)",
-      "Polymarket: «Will Anthropic's valuation hit (HIGH) $2.0T by December 31?» 100% (+70 pt in un giorno)",
-      "Polymarket: «Will Anthropic's valuation hit (HIGH) $2.25T by December 31?» 42% (+25 pt in un giorno)",
-      "Insider in gruppo: AVTR (2 insider, 2.964.094 $), CLF (3 insider, 2.827.376 $), DEI (2 insider, 1.999.470 $), BKV (2 insider, 1.083.323 $)",
-      "Insider che comprano nel calo: AOMC (-14% nel mese), AVTR (-11% nel mese), BKV (-43% nel mese), BLBD (-34% nel mese)",
+      "IA che sostituisce il lavoro: in amplificazione sulle grandi testate (7 titoli, 2.22× il solito, 6 fonti)",
+      "Quantum, spazio e droni: in amplificazione sulle grandi testate (20 titoli, 1.72× il solito, 9 fonti)",
+      "Biotech e farmaci: in amplificazione sulle grandi testate (4 titoli, 1.56× il solito, 4 fonti)",
+      "Parole nuove in più fonti: «spacex shares» (4), «cars com» (3)",
+      "Polymarket: «US x Iran effective ceasefire continues through December 31, 2026?» 74% (+38 pt in un giorno)",
+      "Polymarket: «Will Russia announce a new forced mobilization by December 31, 2026?» 2% (-20 pt in un giorno)",
+      "Insider in gruppo: LOGC (2 insider, 3.255.178 $), AVTR (2 insider, 2.964.094 $), CLF (3 insider, 2.827.376 $), DEI (2 insider, 1.999.470 $)",
+      "Insider che comprano nel calo: AOMC (-10% nel mese), AVTR (-11% nel mese), BBT (-12% nel mese), BKV (-43% nel mese)",
       "Ricerche Google in partenza: «Nvidia stock»",
       "Ricerche Google in salita: «gold price», «Costco stock», «Disney stock»",
       "Ricerche Google al picco: «bitcoin»",
-      "Registro dei casi: 6 nuovi casi annotati per il test"
+      "Registro dei casi: 4 nuovi casi annotati per il test"
     ],
     "traguardi": [],
     "stato_test": {
@@ -266,21 +268,21 @@
       "temi_pronti": true,
       "registro": {
         "insider nel calo": {
-          "casi": 160,
+          "casi": 162,
           "chiusi_20": 70,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
           "diff_20": -0.0393
         },
         "insider in gruppo": {
-          "casi": 108,
+          "casi": 109,
           "chiusi_20": 58,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
           "diff_20": -0.0371
         },
         "tema sulle grandi testate": {
-          "casi": 34,
+          "casi": 35,
           "chiusi_20": 20,
           "chiusi_60": 0,
           "giudizio": "in raccolta",
@@ -325,58 +327,81 @@
     },
     "temi_in_crescita": [
       {
-        "tema": "Recessione e lavoro",
-        "fase": "nascente (origine o social, non ancora sulle testate)",
-        "titoli": 13,
+        "tema": "IA che sostituisce il lavoro",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 7,
+        "rapporto": 2.22,
+        "esempio": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in"
+      },
+      {
+        "tema": "Quantum, spazio e droni",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 20,
         "rapporto": 1.72,
-        "esempio": "Unemployment rate in Ellis County drops in November"
+        "esempio": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!"
+      },
+      {
+        "tema": "Biotech e farmaci",
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 4,
+        "rapporto": 1.56,
+        "esempio": "America’s Drugmakers Can’t Quit China"
       }
     ],
     "narrative_emergenti": [
       {
-        "parole": "consumer sentiment",
+        "parole": "spacex shares",
         "fonti": 4,
-        "esempio": "Why high GDP doesn’t always equal high consumer sentiment"
+        "esempio": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment."
       },
       {
-        "parole": "holiday season",
+        "parole": "cars com",
         "fonti": 3,
-        "esempio": "U.K. Consumer Confidence Stalls Amid Holiday Season"
+        "esempio": "Capital One to buy Cars.com for about $993 million"
       }
     ],
     "mercati_previsione_mosse": [
       {
         "mercato": "Polymarket",
-        "domanda": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
-        "prob": 1.0,
-        "var_giorno": 0.705
-      },
-      {
-        "mercato": "Polymarket",
-        "domanda": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-        "prob": 0.423,
-        "var_giorno": 0.253
-      },
-      {
-        "mercato": "Polymarket",
-        "domanda": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-        "prob": 0.665,
-        "var_giorno": 0.165
+        "domanda": "US x Iran effective ceasefire continues through December 31, 2026?",
+        "prob": 0.74,
+        "var_giorno": 0.385
       },
       {
         "mercato": "Polymarket",
         "domanda": "Will Russia announce a new forced mobilization by December 31, 2026?",
-        "prob": 0.225,
-        "var_giorno": 0.126
+        "prob": 0.024,
+        "var_giorno": -0.202
       },
       {
         "mercato": "Polymarket",
-        "domanda": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
-        "prob": 0.141,
-        "var_giorno": -0.099
+        "domanda": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+        "prob": 0.135,
+        "var_giorno": -0.18
+      },
+      {
+        "mercato": "Polymarket",
+        "domanda": "Will Anthropic have the best AI model at the end of December 2026?",
+        "prob": 0.275,
+        "var_giorno": 0.1
       }
     ],
     "insider_gruppi": [
+      {
+        "ticker": "LOGC",
+        "emittente": "ContextLogic Holdings Inc.",
+        "insider": 2,
+        "valore_totale": 3255178,
+        "ultima_operazione": "2026-12-16",
+        "chi": [
+          "LEVY PAUL S (consigliere)",
+          "Ward Mark Joseph (consigliere, President)"
+        ],
+        "rendimento_1m": 0.161,
+        "dal_massimo_12m": -0.024,
+        "sopra_media200": true,
+        "sp500": false
+      },
       {
         "ticker": "AVTR",
         "emittente": "Avantor, Inc.",
@@ -452,28 +477,13 @@
         "dal_massimo_12m": -0.302,
         "sopra_media200": true,
         "sp500": false
-      },
-      {
-        "ticker": "ABSI",
-        "emittente": "Absci Corp",
-        "insider": 2,
-        "valore_totale": 507333,
-        "ultima_operazione": "2026-12-16",
-        "chi": [
-          "Pangalos Menelas N (consigliere)",
-          "VAN HOUTEN FRANS (consigliere)"
-        ],
-        "rendimento_1m": 0.093,
-        "dal_massimo_12m": -0.261,
-        "sopra_media200": true,
-        "sp500": false
       }
     ],
     "insider_nel_calo": [
       {
         "ticker": "AOMC",
-        "rendimento_1m": -0.137,
-        "dal_massimo_12m": -0.487,
+        "rendimento_1m": -0.104,
+        "dal_massimo_12m": -0.465,
         "sopra_media200": true,
         "sp500": false
       },
@@ -482,6 +492,13 @@
         "rendimento_1m": -0.107,
         "dal_massimo_12m": -0.206,
         "sopra_media200": true,
+        "sp500": false
+      },
+      {
+        "ticker": "BBT",
+        "rendimento_1m": -0.117,
+        "dal_massimo_12m": -0.174,
+        "sopra_media200": false,
         "sp500": false
       },
       {
@@ -504,21 +521,14 @@
         "dal_massimo_12m": -0.22,
         "sopra_media200": false,
         "sp500": false
-      },
-      {
-        "ticker": "BY",
-        "rendimento_1m": -0.12,
-        "dal_massimo_12m": -0.157,
-        "sopra_media200": false,
-        "sp500": false
       }
     ],
     "congresso_vertici": [],
-    "congresso_comunicazioni": 17,
+    "congresso_comunicazioni": 21,
     "presidente_nuove_comunicazioni": 0,
     "trends": {
-      "settimana": "2026-12-06",
-      "indice": 13.8,
+      "settimana": "2026-12-13",
+      "indice": 13.0,
       "percentile_52_settimane": 62,
       "sopra_90": false,
       "lettura": "indice di paura nella norma"
@@ -564,7 +574,7 @@
         ],
         "mese": 0.114,
         "sopra_media200": false,
-        "vol_implicita": 45.2
+        "vol_implicita": 61.9
       },
       {
         "ticker": "NVDA",
@@ -575,7 +585,7 @@
         ],
         "mese": -0.063,
         "sopra_media200": false,
-        "vol_implicita": 51.9
+        "vol_implicita": 223.3
       },
       {
         "ticker": "QQQ",
@@ -586,18 +596,18 @@
         ],
         "mese": 0.028,
         "sopra_media200": false,
-        "vol_implicita": 20.9
+        "vol_implicita": 81.5
       },
       {
         "ticker": "SPY",
         "origine": "posizione aperta",
         "da_notare": [
           "tema «Bolla e crollo» in calo",
-          "tema «Recessione e lavoro» nascente"
+          "tema «Fed e tassi» in calo"
         ],
-        "mese": -0.004,
+        "mese": -0.001,
         "sopra_media200": false,
-        "vol_implicita": 15.7
+        "vol_implicita": 87.2
       },
       {
         "ticker": "GOOGL",
@@ -607,7 +617,7 @@
         ],
         "mese": 0.001,
         "sopra_media200": false,
-        "vol_implicita": 34.2
+        "vol_implicita": 117.7
       },
       {
         "ticker": "AAOI",
@@ -617,36 +627,34 @@
         ],
         "mese": -0.132,
         "sopra_media200": false,
-        "vol_implicita": 96.8
+        "vol_implicita": 140.1
       }
     ],
     "registro_casi": {
       "nuovi_oggi": [
-        "ricerca in salita: Costco stock → COST",
-        "ricerca in salita: Disney stock → DIS",
-        "insider in gruppo: AOMC → AOMC",
-        "insider in gruppo: CE → CE",
-        "insider nel calo: CE → CE",
-        "insider nel calo: FMAO → FMAO"
+        "tema sulle grandi testate: IA che sostituisce il lavoro → IGV",
+        "insider in gruppo: BUSE → BUSE",
+        "insider nel calo: BBT → BBT",
+        "insider nel calo: FBNC → FBNC"
       ],
       "bilancio": [
         {
           "tipo": "insider nel calo",
-          "casi": 160,
+          "casi": 162,
           "chiusi_20": 70,
           "diff_20": -0.0393,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "insider in gruppo",
-          "casi": 108,
+          "casi": 109,
           "chiusi_20": 58,
           "diff_20": -0.0371,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "tema sulle grandi testate",
-          "casi": 34,
+          "casi": 35,
           "chiusi_20": 20,
           "diff_20": -0.1029,
           "giudizio": "in raccolta"
@@ -689,8 +697,6 @@
       ]
     },
     "fonti_non_raggiungibili": [
-      "Senato USA (eFD)",
-      "Cassandra Unchained (M. Burry)",
       "Yahoo Finance",
       "r/wallstreetbets",
       "r/stocks",
@@ -698,22 +704,20 @@
       "r/options",
       "r/StockMarket",
       "r/Economics",
-      "GDELT (Recessione e lavoro)",
-      "GDELT (Banche sotto pressione)",
-      "GDELT"
+      "GDELT (Quantum, spazio e droni)"
     ]
   },
   "radar_movimenti": {
     "stato": "in prova, solo registro",
-    "data": "2026-12-18",
+    "data": "2026-12-21",
     "completo": true,
     "problemi": {
       "universo": "composizioni non scaricate: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)",
       "dati_non_validi": {
-        "varianza dell'evento negativa": 7,
+        "varianza dell'evento negativa": 14,
         "volatilità di base negativa": 4
       },
-      "orario_ignoto": "14 titoli nella finestra senza orario (trattati come prima dell'apertura)"
+      "orario_ignoto": "17 titoli nella finestra senza orario (trattati come prima dell'apertura)"
     },
     "nota": "Solo informazione per l'agente: nessun ordine e nessuna regola nuova. Piano: strategia/piano-radar-movimenti.md",
     "soglie": {
@@ -743,37 +747,40 @@
         "universo": 518,
         "con_metriche": 518,
         "rating_ok": 517,
-        "utili_prossimi_60_giorni": 371,
-        "in_finestra": 4,
+        "utili_prossimi_60_giorni": 370,
+        "in_finestra": 6,
         "cancello_ok": 0,
         "validi": 0,
         "economici": 0,
         "cari": 0,
-        "dato_non_valido": 0,
+        "dato_non_valido": 1,
         "storico_insufficiente": 0,
-        "senza_data_utili": 147,
+        "senza_data_utili": 148,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 4
+          "liquidità: forchetta": 4,
+          "liquidità: open interest": 1,
+          "dato non valido: varianza dell'evento negativa": 1
         }
       },
       "small/mid": {
         "universo": 2000,
         "con_metriche": 2000,
-        "rating_ok": 1681,
-        "utili_prossimi_60_giorni": 691,
-        "in_finestra": 31,
-        "cancello_ok": 2,
-        "validi": 2,
+        "rating_ok": 1683,
+        "utili_prossimi_60_giorni": 701,
+        "in_finestra": 37,
+        "cancello_ok": 3,
+        "validi": 3,
         "economici": 0,
-        "cari": 1,
-        "dato_non_valido": 11,
+        "cari": 2,
+        "dato_non_valido": 17,
         "storico_insufficiente": 0,
-        "senza_data_utili": 1309,
+        "senza_data_utili": 1299,
         "esclusi_per_motivo": {
-          "liquidità: forchetta": 13,
-          "dato non valido: varianza dell'evento negativa": 7,
+          "dato non valido: varianza dell'evento negativa": 13,
+          "liquidità: forchetta": 10,
           "liquidità: liquidity rating": 5,
-          "dato non valido: volatilità di base negativa": 4
+          "dato non valido: volatilità di base negativa": 4,
+          "liquidità: open interest": 2
         }
       }
     },
@@ -810,9 +817,9 @@
         "fascia": "1-3",
         "validi": 1,
         "economici": 0,
-        "cari": 0,
-        "mediana_rapporto": 1.069,
-        "mediana_implicito_su_straddle": 0.307
+        "cari": 1,
+        "mediana_rapporto": 1.333,
+        "mediana_implicito_su_straddle": 0.375
       },
       {
         "segmento": "small/mid",
@@ -826,18 +833,18 @@
       {
         "segmento": "small/mid",
         "fascia": "8-15",
-        "validi": 1,
+        "validi": 2,
         "economici": 0,
         "cari": 1,
-        "mediana_rapporto": 1.22,
-        "mediana_implicito_su_straddle": 0.847
+        "mediana_rapporto": 1.67,
+        "mediana_implicito_su_straddle": 0.699
       }
     ],
-    "fotografie": 35,
+    "fotografie": 43,
     "registro_eventi": {
-      "righe": 2651,
+      "righe": 2661,
       "misurati": 2003,
-      "misurati_stasera": 31
+      "misurati_stasera": 36
     },
     "verdetto_per_fascia": [
       {
@@ -907,18 +914,18 @@
         "differenza_punti": 11.1
       }
     ],
-    "secondi": 61.8,
+    "secondi": 52.3,
     "tappe_secondi": {
-      "universo": 34.5,
-      "metriche": 42.2,
-      "dolthub": 57.7,
-      "implicito": 57.7,
-      "catene": 59.2,
-      "cancello": 59.7,
-      "prezzi": 61.2,
-      "storico": 61.2,
-      "semaforo_b": 61.2,
-      "registri": 61.8
+      "universo": 33.0,
+      "metriche": 41.2,
+      "dolthub": 46.6,
+      "implicito": 46.6,
+      "catene": 48.1,
+      "cancello": 48.3,
+      "prezzi": 50.1,
+      "storico": 50.1,
+      "semaforo_b": 50.1,
+      "registri": 52.3
     }
   }
 }

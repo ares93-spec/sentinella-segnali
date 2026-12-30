@@ -1,5 +1,5 @@
 {
-  "generato": "2026-12-29 04:40",
+  "generato": "2026-12-30 02:51",
   "nota": "Segnali calcolati sulla chiusura; prezzi delle opzioni da Yahoo, indicativi.",
   "scanner": {
     "etf": {
@@ -16,8 +16,8 @@
           "strike": 670.0,
           "scadenza": "2027-02-19",
           "pagato": 29.17,
-          "valore_medio": 28.06,
-          "risultato_pct": -3.8,
+          "valore_medio": 25.09,
+          "risultato_pct": -14.0,
           "giorni_alla_scadenza": 53,
           "azione": "tieni"
         },
@@ -26,8 +26,8 @@
           "strike": 710.0,
           "scadenza": "2027-02-19",
           "pagato": 27.75,
-          "valore_medio": 7.56,
-          "risultato_pct": -72.7,
+          "valore_medio": 6.2,
+          "risultato_pct": -77.7,
           "giorni_alla_scadenza": 53,
           "azione": "tieni"
         }
@@ -100,19 +100,19 @@
           "segnale_oggi": false
         },
         {
-          "etf": "MDY",
-          "nome": "Mid cap USA",
-          "prezzo": 656.94,
-          "massimo_55s": 679.13,
+          "etf": "IBB",
+          "nome": "Biotech grandi",
+          "prezzo": 220.68,
+          "massimo_55s": 228.17,
           "distanza_dal_massimo": -3.3,
-          "sedute_dall_ultimo_massimo": 93,
-          "rialzo_1m": 0.9,
-          "rialzo_6m": -5.3,
-          "sopra_media50": false,
+          "sedute_dall_ultimo_massimo": 15,
+          "rialzo_1m": 1.2,
+          "rialzo_6m": 16.4,
+          "sopra_media50": true,
           "ok_massimo": false,
           "ok_mercato": true,
-          "ultimo_segnale": "2026-08-04T00:00:00.000",
-          "sedute_dal_segnale": 101,
+          "ultimo_segnale": "2026-11-04T00:00:00.000",
+          "sedute_dal_segnale": 36,
           "segnale_oggi": false
         }
       ]
@@ -127,8 +127,8 @@
           "scadenza": "2026-12-31",
           "prezzo": 738.58,
           "pagato": 10.13,
-          "valore": 2.85,
-          "risultato_pct": -72,
+          "valore": 1.04,
+          "risultato_pct": -90,
           "giorni": 3,
           "azione": "tieni fino alla scadenza"
         }
@@ -200,17 +200,17 @@
     }
   },
   "correzioni": {
-    "dati_al": "2026-12-28",
-    "semaforo": "R1",
-    "significato": "verde: sopra la media a 200, piano normale",
-    "spx": 7418.97,
-    "media200": 7395.06,
-    "distanza_media200_pct": 0.3,
+    "dati_al": "2026-12-29",
+    "semaforo": "R2",
+    "significato": "giallo: sotto la media a 200, lavoro stabile. Put spread fermi, si prepara l'acquisto (L1, L2)",
+    "spx": 7393.4,
+    "media200": 7398.87,
+    "distanza_media200_pct": -0.1,
     "media200_in_calo": false,
-    "media50": 7399.19,
-    "calo_dal_massimo_52s_pct": -5.1,
-    "sedute_dal_massimo": 57,
-    "vix": 15.43,
+    "media50": 7393.87,
+    "calo_dal_massimo_52s_pct": -5.4,
+    "sedute_dal_massimo": 58,
+    "vix": 15.55,
     "vix_max_60_sedute": 35.89,
     "vix_sopra_40_nelle_ultime_120": false,
     "disoccupazione": {
@@ -222,7 +222,7 @@
     },
     "segnali_attivi": [],
     "avvisi": [
-      "S&P oltre il 5% sotto il massimo a 52 settimane (57 sedute dal massimo)"
+      "semaforo cambiato: da R1 a R2"
     ],
     "ampiezza": "non ancora calcolata (regola in prova da aggiungere)",
     "regole": "Operative: L1, L2, L3. In prova, solo registro: S2 (correzioni/registro.csv). un contratto XSP, circa il 3% del conto (900 $ su 30.000 $); una posizione per regola, tre al massimo",
@@ -243,23 +243,23 @@
     "regola": "Con 5 sedute alla fine del mese, se SPY meno TLT da inizio mese è sotto il 20% più basso dei mesi passati: compra azioni SPY per circa 3000 $ all'apertura della seduta dopo, stop GTC a -5% dal prezzo pagato, vendi alla chiusura dell'ultima seduta del mese."
   },
   "narrativa": {
-    "generato": "2026-12-29 03:43",
-    "giornata": "2026-12-28",
+    "generato": "2026-12-30 02:06",
+    "giornata": "2026-12-29",
     "come_leggere": "Contesto sulle narrative di mercato, non un segnale operativo. Riportare prima cosa riguarda le posizioni aperte e i segnali degli scanner (posizioni_e_segnali), poi la sintesi e i temi in amplificazione. Il registro dei casi è in raccolta: non trarne conclusioni prima del giudizio. Resoconto completo: segnali/narrativa.md nel repository sentinella-posizioni.",
     "sintesi": [
       "NVDA (posizione aperta): ricerca «Nvidia stock» in partenza; operazioni del Congresso",
-      "QQQ (posizione aperta): ricerca «AI bubble» in salita; ricerca «Nvidia stock» in partenza",
+      "QQQ (posizione aperta): tema «IA: investimenti e data center» in calo; ricerca «AI bubble» in salita; ricerca «Nvidia stock» in partenza",
       "SPY (posizione aperta): tema «Recessione e lavoro» in calo; tema «Fed e tassi» in calo; ricerca «AI bubble» in salita",
       "GOOGL (posizione aperta): operazioni del Congresso",
-      "Geopolitica e guerre: arrivata alla massa (copertura mondiale doppia del solito) (59 titoli, 2.54× il solito, 8 fonti)",
-      "Parole nuove in più fonti: «strikes cuba» (5), «strike cuba» (4), «cuba strikes» (4), «cuba strike» (3)",
-      "Polymarket: «US x Iran effective ceasefire continues through January 31, 2027?» 38% (+16 pt in un giorno)",
-      "Polymarket: «US x Iran effective ceasefire continues through January 8, 2027?» 74% (+8 pt in un giorno)",
-      "Insider in gruppo: GLNG (2 insider, 5.197.000 $), ESOA (2 insider, 893.391 $), TFIN (2 insider, 797.038 $), ABSI (2 insider, 507.333 $)",
-      "Insider che comprano nel calo: BBT (-10% nel mese), CAPL (-21% nel mese), CBAN (-11% nel mese), DAKT (-23% nel mese)",
+      "Geopolitica e guerre: in amplificazione sulle grandi testate (43 titoli, 1.73× il solito, 7 fonti)",
+      "Parole nuove in più fonti: «cuba strike» (4), «fed minutes» (3), «strikes cuba» (3), «kalshi coinbase» (3)",
+      "Polymarket: «Will no Fed rate cuts happen in 2027?» 44% (-16 pt in un giorno)",
+      "Kalshi: «Will the U.S. State Department issue a Level 4 warning for Taiwan before Jan 1, 2028? — Be» 32% (+8 pt in un giorno)",
+      "Insider in gruppo: GLNG (2 insider, 5.197.000 $), ESOA (2 insider, 893.391 $), NA (2 insider, 650.023 $), ABSI (2 insider, 507.333 $)",
+      "Insider che comprano nel calo: BBT (-10% nel mese), BY (-11% nel mese), CAPL (-21% nel mese), CBAN (-11% nel mese)",
       "Ricerche Google in partenza: «Nvidia stock»",
-      "Ricerche Google in salita: «bitcoin», «quantum computing», «gold price»",
-      "Registro dei casi: 7 nuovi casi annotati per il test"
+      "Ricerche Google in salita: «bitcoin», «quantum computing»",
+      "Registro dei casi: 4 nuovi casi annotati per il test"
     ],
     "traguardi": [],
     "stato_test": {
@@ -267,21 +267,21 @@
       "temi_pronti": true,
       "registro": {
         "insider nel calo": {
-          "casi": 168,
+          "casi": 169,
           "chiusi_20": 88,
           "chiusi_60": 0,
           "giudizio": "non batte un giorno qualsiasi",
           "diff_20": -0.0259
         },
         "insider in gruppo": {
-          "casi": 119,
+          "casi": 121,
           "chiusi_20": 69,
-          "chiusi_60": 0,
+          "chiusi_60": 1,
           "giudizio": "non batte un giorno qualsiasi",
           "diff_20": -0.0339
         },
         "tema sulle grandi testate": {
-          "casi": 35,
+          "casi": 36,
           "chiusi_20": 22,
           "chiusi_60": 0,
           "giudizio": "in raccolta",
@@ -327,55 +327,45 @@
     "temi_in_crescita": [
       {
         "tema": "Geopolitica e guerre",
-        "fase": "arrivata alla massa (copertura mondiale doppia del solito)",
-        "titoli": 59,
-        "rapporto": 2.54,
-        "esempio": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland"
+        "fase": "in amplificazione sulle grandi testate",
+        "titoli": 43,
+        "rapporto": 1.73,
+        "esempio": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland"
       }
     ],
     "narrative_emergenti": [
       {
+        "parole": "cuba strike",
+        "fonti": 4,
+        "esempio": "U.S. Stocks Decline Slightly After Cuba Strike"
+      },
+      {
+        "parole": "fed minutes",
+        "fonti": 3,
+        "esempio": "Gold Futures Fall As Market Awaits Fed Minutes"
+      },
+      {
         "parole": "strikes cuba",
-        "fonti": 5,
+        "fonti": 3,
         "esempio": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba"
       },
       {
-        "parole": "strike cuba",
-        "fonti": 4,
-        "esempio": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba"
-      },
-      {
-        "parole": "cuba strikes",
-        "fonti": 4,
-        "esempio": "Hotel Stocks Mostly Up After Cuba Strikes"
-      },
-      {
-        "parole": "cuba strike",
+        "parole": "kalshi coinbase",
         "fonti": 3,
-        "esempio": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower"
-      },
-      {
-        "parole": "attack cuba",
-        "fonti": 3,
-        "esempio": "Trump’s Military Attack on Cuba"
-      },
-      {
-        "parole": "natural gas",
-        "fonti": 3,
-        "esempio": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand"
+        "esempio": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial"
       }
     ],
     "mercati_previsione_mosse": [
       {
         "mercato": "Polymarket",
-        "domanda": "US x Iran effective ceasefire continues through January 31, 2027?",
-        "prob": 0.385,
-        "var_giorno": 0.155
+        "domanda": "Will no Fed rate cuts happen in 2027?",
+        "prob": 0.445,
+        "var_giorno": -0.155
       },
       {
-        "mercato": "Polymarket",
-        "domanda": "US x Iran effective ceasefire continues through January 8, 2027?",
-        "prob": 0.735,
+        "mercato": "Kalshi",
+        "domanda": "Will the U.S. State Department issue a Level 4 warning for Taiwan before Jan 1, 2028? — Before Jan 1, 2028",
+        "prob": 0.32,
         "var_giorno": 0.08
       }
     ],
@@ -411,17 +401,17 @@
         "sp500": false
       },
       {
-        "ticker": "TFIN",
-        "emittente": "Triumph Financial, Inc.",
+        "ticker": "NA",
+        "emittente": "VINEBROOK HOMES TRUST, INC.",
         "insider": 2,
-        "valore_totale": 797038,
-        "ultima_operazione": "2026-12-15",
+        "valore_totale": 650023,
+        "ultima_operazione": "2026-12-22",
         "chi": [
-          "Anderson Charles Albert (consigliere)",
-          "Sepulveda Carlos M (consigliere)"
+          "McGraner Matt (See Remarks)",
+          "Richards Paul (See Remarks)"
         ],
-        "rendimento_1m": -0.096,
-        "dal_massimo_12m": -0.38,
+        "rendimento_1m": -0.061,
+        "dal_massimo_12m": -0.751,
         "sopra_media200": false,
         "sp500": false
       },
@@ -481,6 +471,13 @@
         "sp500": false
       },
       {
+        "ticker": "BY",
+        "rendimento_1m": -0.11,
+        "dal_massimo_12m": -0.153,
+        "sopra_media200": false,
+        "sp500": false
+      },
+      {
         "ticker": "CAPL",
         "rendimento_1m": -0.209,
         "dal_massimo_12m": -0.327,
@@ -491,13 +488,6 @@
         "ticker": "CBAN",
         "rendimento_1m": -0.11,
         "dal_massimo_12m": -0.221,
-        "sopra_media200": false,
-        "sp500": false
-      },
-      {
-        "ticker": "DAKT",
-        "rendimento_1m": -0.232,
-        "dal_massimo_12m": -0.493,
         "sopra_media200": false,
         "sp500": false
       },
@@ -517,7 +507,7 @@
       }
     ],
     "congresso_vertici": [],
-    "congresso_comunicazioni": 15,
+    "congresso_comunicazioni": 10,
     "presidente_nuove_comunicazioni": 0,
     "trends": {
       "settimana": "2026-12-20",
@@ -531,25 +521,19 @@
         "parola": "Nvidia stock",
         "gruppo": "aziende 3",
         "stato": "in partenza",
-        "ultime4_vs_3mesi": 2.09
+        "ultime4_vs_3mesi": 1.28
       },
       {
         "parola": "bitcoin",
         "gruppo": "temi 3",
         "stato": "in salita",
-        "ultime4_vs_3mesi": 1.93
+        "ultime4_vs_3mesi": 1.83
       },
       {
         "parola": "quantum computing",
         "gruppo": "temi 5",
         "stato": "in salita",
         "ultime4_vs_3mesi": 1.32
-      },
-      {
-        "parola": "gold price",
-        "gruppo": "temi 3",
-        "stato": "in salita",
-        "ultime4_vs_3mesi": 1.2
       }
     ],
     "posizioni_e_segnali": [
@@ -561,7 +545,7 @@
         ],
         "mese": 0.018,
         "sopra_media200": false,
-        "vol_implicita": 89.4
+        "vol_implicita": 133.3
       },
       {
         "ticker": "MLYS",
@@ -571,7 +555,7 @@
         ],
         "mese": -0.138,
         "sopra_media200": false,
-        "vol_implicita": 75.0
+        "vol_implicita": 245.3
       },
       {
         "ticker": "NVDA",
@@ -582,18 +566,19 @@
         ],
         "mese": -0.048,
         "sopra_media200": false,
-        "vol_implicita": 50.0
+        "vol_implicita": 216.7
       },
       {
         "ticker": "QQQ",
         "origine": "posizione aperta",
         "da_notare": [
+          "tema «IA: investimenti e data center» in calo",
           "ricerca «AI bubble» in salita",
           "ricerca «Nvidia stock» in partenza"
         ],
         "mese": 0.072,
         "sopra_media200": false,
-        "vol_implicita": 20.4
+        "vol_implicita": 96.3
       },
       {
         "ticker": "SPY",
@@ -605,7 +590,7 @@
         ],
         "mese": 0.034,
         "sopra_media200": true,
-        "vol_implicita": 14.9
+        "vol_implicita": 84.9
       },
       {
         "ticker": "GOOGL",
@@ -615,7 +600,7 @@
         ],
         "mese": 0.063,
         "sopra_media200": false,
-        "vol_implicita": 35.5
+        "vol_implicita": 96.8
       },
       {
         "ticker": "AAOI",
@@ -625,37 +610,34 @@
         ],
         "mese": -0.14,
         "sopra_media200": false,
-        "vol_implicita": 95.6
+        "vol_implicita": 124.5
       }
     ],
     "registro_casi": {
       "nuovi_oggi": [
-        "tema arrivato alla massa: Geopolitica e guerre → ITA",
-        "insider in gruppo: XZO → XZO",
-        "insider in gruppo: XPRO → XPRO",
-        "insider in gruppo: UBCP → UBCP",
-        "insider in gruppo: FSSL → FSSL",
-        "insider in gruppo: VRA → VRA",
-        "insider nel calo: XPRO → XPRO"
+        "tema sulle grandi testate: Geopolitica e guerre → ITA",
+        "insider in gruppo: NA → NA",
+        "insider in gruppo: TSM → TSM",
+        "insider nel calo: QNBC → QNBC"
       ],
       "bilancio": [
         {
           "tipo": "insider nel calo",
-          "casi": 168,
+          "casi": 169,
           "chiusi_20": 88,
           "diff_20": -0.0259,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "insider in gruppo",
-          "casi": 119,
+          "casi": 121,
           "chiusi_20": 69,
           "diff_20": -0.0339,
           "giudizio": "non batte un giorno qualsiasi"
         },
         {
           "tipo": "tema sulle grandi testate",
-          "casi": 35,
+          "casi": 36,
           "chiusi_20": 22,
           "diff_20": -0.0914,
           "giudizio": "in raccolta"
@@ -698,7 +680,6 @@
       ]
     },
     "fonti_non_raggiungibili": [
-      "Kyla Scanlon",
       "Yahoo Finance",
       "r/wallstreetbets",
       "r/stocks",
@@ -706,18 +687,18 @@
       "r/options",
       "r/StockMarket",
       "r/Economics",
-      "GDELT (Difesa e cybersicurezza)",
-      "GDELT (Dollaro e valute)"
+      "Hacker News",
+      "GDELT (Robotica)"
     ]
   },
   "radar_movimenti": {
     "stato": "in prova, solo registro",
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "completo": false,
     "problemi": {},
     "nota": "Solo informazione per l'agente: nessun ordine e nessuna regola nuova. Piano: strategia/piano-radar-movimenti.md",
     "errore": "RuntimeError: accesso a tastytrade rifiutato (400): controlla TT_SECRET e TT_REFRESH",
-    "secondi": 0.2,
+    "secondi": 0.3,
     "tappe_secondi": {}
   }
 }
